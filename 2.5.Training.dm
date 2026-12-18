@@ -1,0 +1,12 @@
+turf/Line/icon='training.dmi'
+turf/mobblockline
+	Entered()
+		if(ismob(usr))usr.y--
+		..()
+turf/LineTraining
+	name=""
+	icon='training.dmi'
+	icon_state="line"
+obj/projectiletraining
+	icon='training.dmi'
+	icon_state="aim"

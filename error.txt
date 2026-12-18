@@ -1,0 +1,2925 @@
+World opened on network port 1000.
+BYOND Error: failed to certify Aishot13
+BYOND Error: failed to certify ShadowMatch
+World opened on network port 1000.
+World opened on network port 1000.
+BYOND Error: failed to certify Uchila111
+BYOND Error: failed to certify Zacharie
+Warning: type read from file (/mob/Owner/verb/Remove_Game_Master) is not defined
+runtime error: type mismatch: Zane Uchiha (/mob/player) += Phoenix Flower Jutsu (/obj/jutsu/uchiha/Phoenix_Flower_Jutsu)
+proc name: Get Jutsu (/mob/Owner/verb/Get_Jutsu)
+  source file: 1.9.Admin Commands.dm,426
+  usr: Zane Uchiha (/mob/player)
+  src: Zane Uchiha (/mob/player)
+  call stack:
+Zane Uchiha (/mob/player): Get Jutsu()
+runtime error: cannot append to list
+proc name: Get Jutsu (/mob/Owner/verb/Get_Jutsu)
+  source file: 1.9.Admin Commands.dm,427
+  usr: Zane Uchiha (/mob/player)
+  src: Zane Uchiha (/mob/player)
+  call stack:
+Zane Uchiha (/mob/player): Get Jutsu()
+Warning: type read from file (/mob/Owner/verb/Remove_Game_Master) is not defined
+World opened on network port 1000.
+World opened on network port 1000.
+World opened on network port 1000.
+World opened on network port 1000.
+World opened on network port 1198.
+World no longer opened to new users.
+Warning: type read from file (/mob/Mod/verb/OOC) is not defined
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1376
+  usr: 0
+  src: Pisti Uchiha (/mob/player)
+  call stack:
+Pisti Uchiha (/mob/player): deathclean(0)
+Pisti Uchiha (/mob/player): death((NPC)Kanou(Leaf) (/mob/NPC/RandomNPC/leafcombatguy), 0)
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1376
+  usr: File in Title Screen (/mob/charactermenu)
+  src: Pisti Uchiha (/mob/player)
+  call stack:
+Pisti Uchiha (/mob/player): deathclean(3)
+Utchiha Pisti (/client): LoadMob("PistiUchiha")
+File in Title Screen (/mob/charactermenu): loadchar()
+the cLoad (3,38,1) (/turf/charcreation/cLoad): Click(the cLoad (3,38,1) (/turf/charcreation/cLoad), "default.map1", "icon-x=24;icon-y=9;left=1;scre...")
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1376
+  usr: File in Title Screen (/mob/charactermenu)
+  src: Pisti Uchiha (/mob/player)
+  call stack:
+Pisti Uchiha (/mob/player): deathclean(3)
+Utchiha Pisti (/client): LoadMob("PistiUchiha")
+File in Title Screen (/mob/charactermenu): loadchar()
+the cLoad (4,38,1) (/turf/charcreation/cLoad): Click(the cLoad (4,38,1) (/turf/charcreation/cLoad), "default.map1", "icon-x=2;icon-y=18;left=1;scre...")
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1376
+  usr: File in Title Screen (/mob/charactermenu)
+  src: Pisti Uchiha (/mob/player)
+  call stack:
+Pisti Uchiha (/mob/player): deathclean(3)
+Utchiha Pisti (/client): LoadMob("PistiUchiha")
+File in Title Screen (/mob/charactermenu): loadchar()
+the cLoad (3,38,1) (/turf/charcreation/cLoad): Click(the cLoad (3,38,1) (/turf/charcreation/cLoad), "default.map1", "icon-x=32;icon-y=18;left=1;scr...")
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1376
+  usr: File in Title Screen (/mob/charactermenu)
+  src: Pisti Uchiha (/mob/player)
+  call stack:
+Pisti Uchiha (/mob/player): deathclean(3)
+Utchiha Pisti (/client): LoadMob("PistiUchiha")
+File in Title Screen (/mob/charactermenu): loadchar()
+the cLoad (10,1,1) (/turf/charcreation/cLoad): Click(the cLoad (10,1,1) (/turf/charcreation/cLoad), "default.map1", "icon-x=5;icon-y=30;left=1;scre...")
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1376
+  usr: Boar(Animal) (/mob/Animal/Boar)
+  src: Pisti Uchiha (/mob/player)
+  call stack:
+Pisti Uchiha (/mob/player): deathclean(0)
+Pisti Uchiha (/mob/player): death(Boar(Animal) (/mob/Animal/Boar), 0)
+World opened on network port 7900.
+Sun Dec 25 13:02:58 2011
+World opened on network port 7900.
+World opened on network port 7900.
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (161,85,1) (/turf/InsideKonoha/floor2))
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (160,86,1) (/turf/InsideKonoha/floor2))
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+Sun Dec 25 14:09:03 2011
+World opened on network port 7900.
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (133,85,1) (/turf/GM_House/trojt))
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (134,85,1) (/turf/InsideKonoha/floor2))
+Sun Dec 25 16:02:44 2011
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (134,81,1) (/turf/InsideKonoha/floor2))
+runtime error: Cannot execute null.removebyakugan().
+proc name: sharregen (/mob/proc/sharregen)
+  source file: 1.5.Procs.dm,1482
+  usr: Kinglamont Uchiha (/mob/player)
+  src: Kinglamont Uchiha (/mob/player)
+  call stack:
+Kinglamont Uchiha (/mob/player): sharregen()
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (132,85,1) (/turf/InsideKonoha/floor2))
+Sun Dec 25 17:07:35 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (253,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (252,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (111,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (111,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (111,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (111,176,3) (/turf/LineTraining), 1)
+Sun Dec 25 18:11:20 2011
+Warning: type read from file (/mob/Mod/verb/OOC) is not defined
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (255,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (255,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3045
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+Sun Dec 25 19:35:00 2011
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+World opened on network port 7900.
+World opened on network port 7900.
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (183,83,1) (/turf/InsideKonoha/floor2))
+Sun Dec 25 21:52:41 2011
+World opened on network port 7900.
+World opened on network port 7900.
+Mon Dec 26 00:42:13 2011
+Warning: type read from file (/mob/Mod/verb/OOC) is not defined
+runtime error: bad del
+proc name: Ban (/mob/Mod/verb/Ban)
+  source file: 1.9.Admin Commands.dm,183
+  usr: the i like mudkipz (/mob/player)
+  src: the i like mudkipz (/mob/player)
+  call stack:
+the i like mudkipz (/mob/player): Ban()
+runtime error: bad del
+proc name: Ban (/mob/Mod/verb/Ban)
+  source file: 1.9.Admin Commands.dm,183
+  usr: the i like mudkipz (/mob/player)
+  src: the i like mudkipz (/mob/player)
+  call stack:
+the i like mudkipz (/mob/player): Ban()
+Mon Dec 26 03:19:16 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (259,358,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (259,358,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (259,358,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (394,60,3) (/turf/LineTraining), 1)
+Mon Dec 26 05:14:21 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (394,60,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (394,60,3) (/turf/LineTraining), 1)
+runtime error: type mismatch: "Genin" + /list (/list)
+proc name: Edit (/mob/GM/verb/Edit)
+  source file: 1.9.Admin Commands.dm,413
+  usr: the i like mudkipz (/mob/player)
+  src: the i like mudkipz (/mob/player)
+  call stack:
+the i like mudkipz (/mob/player): Edit(Hiruko Uchiha (/mob/player))
+Mon Dec 26 08:43:01 2011
+World opened on network port 7900.
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (256,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (255,358,3) (/turf/LineTraining), 1)
+Mon Dec 26 11:01:17 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (112,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (114,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the density (/obj/density), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the density (/obj/density))
+Bone Bullets (/obj/bonebullet2): Move(  (187,85,1) (/turf/Town_Objects/Wall333), 4)
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the density (/obj/density), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the density (/obj/density))
+Bone Bullets (/obj/bonebullet2): Move(  (187,85,1) (/turf/Town_Objects/Wall333), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (256,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (252,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (257,358,3) (/turf/LineTraining), 1)
+Mon Dec 26 12:56:01 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (112,176,3) (/turf/LineTraining), 1)
+runtime error: Cannot read null.x
+proc name: Summon To Spawn (/mob/Mod/verb/Summon_To_Spawn)
+  source file: 1.9.Admin Commands.dm,24
+  usr: Jackieman Kaguya (/mob/player)
+  src: Jackieman Kaguya (/mob/player)
+  call stack:
+Jackieman Kaguya (/mob/player): Summon To Spawn()
+Mon Dec 26 14:47:42 2011
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the density (/obj/density), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the density (/obj/density))
+Bone Bullets (/obj/bonebullet2): Move(  (187,85,1) (/turf/Town_Objects/Wall333), 4)
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+BYOND Error:(Sfile.cpp,337) error reading file node
+World no longer opened to new users.
+World opened on network port 7900.
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (158,82,1) (/turf/InsideKonoha/floor2))
+Mon Dec 26 19:24:11 2011
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+World opened on network port 7900.
+World opened on network port 7900.
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+World opened on network port 7900.
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New(Sand (279,280,2) (/turf/Sand/Middle2))
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+  usr: 0
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): deathclean(0)
+GrandMAster Chunk (/mob/player): death(Odko (/mob/player), 0)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New(  (105,30,1) (/turf/Darkness/alpha150))
+Tue Dec 27 21:56:53 2011
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko Uchiha (/mob/player)
+  src: Odko Uchiha (/mob/player)
+  call stack:
+Odko Uchiha (/mob/player): World Save()
+World opened on network port 7900.
+runtime error: Cannot modify Cancel.tmprank.
+proc name: Remove Kage (/mob/Owner/verb/Remove_Kage)
+  source file: 1.9.Admin Commands.dm,514
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): Remove Kage()
+runtime error: Cannot read null.village
+proc name: Recruit Missing-Nin (/mob/Kage/verb/Recruit_Missing_Nin)
+  source file: 3.0 Kage.dm,303
+  usr: Hiruko Uchiha (/mob/player)
+  src: Hiruko Uchiha (/mob/player)
+  call stack:
+Hiruko Uchiha (/mob/player): Recruit Missing-Nin()
+runtime error: Cannot read null.verbs
+proc name: Make Moderator (/mob/Owner/verb/Make_Moderator)
+  source file: 1.9.Admin Commands.dm,482
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): Make Moderator()
+Tue Dec 27 23:20:26 2011
+BYOND Error: failed to certify Ironkai
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+World opened on network port 7900.
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (249,341,1) (/turf/InsideKonoha/floor3))
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Odko (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New( (247,342,1) (/turf/InsideKonoha/floor3))
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+Warning: type read from file (/mob/verb/amaterasujutsu) is not defined
+Wed Dec 28 00:43:50 2011
+runtime error: Cannot read null.x
+proc name: Summon To Spawn (/mob/Mod/verb/Summon_To_Spawn)
+  source file: 1.9.Admin Commands.dm,24
+  usr: Hiruko Uchiha (/mob/player)
+  src: Hiruko Uchiha (/mob/player)
+  call stack:
+Hiruko Uchiha (/mob/player): Summon To Spawn()
+runtime error: Cannot read null.key
+proc name: Boot (/mob/Mod/verb/Boot)
+  source file: 1.9.Admin Commands.dm,52
+  usr: Hiruko Uchiha (/mob/player)
+  src: Hiruko Uchiha (/mob/player)
+  call stack:
+Hiruko Uchiha (/mob/player): Boot()
+runtime error: Cannot read null.key
+proc name: Boot (/mob/Mod/verb/Boot)
+  source file: 1.9.Admin Commands.dm,52
+  usr: Hiruko Uchiha (/mob/player)
+  src: Hiruko Uchiha (/mob/player)
+  call stack:
+Hiruko Uchiha (/mob/player): Boot()
+Wed Dec 28 01:57:01 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (252,358,3) (/turf/LineTraining), 8)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (251,358,3) (/turf/LineTraining), 8)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (253,358,3) (/turf/LineTraining), 8)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (396,60,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (394,60,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (252,358,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (253,358,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (395,60,3) (/turf/LineTraining), 4)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (252,358,3) (/turf/LineTraining), 4)
+World opened on network port 7900.
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Noshigaki Uchiha (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New(Building (235,340,2) (/turf/Buildings/academy))
+runtime error: Cannot read null.key
+proc name: Boot (/mob/Mod/verb/Boot)
+  source file: 1.9.Admin Commands.dm,52
+  usr: Jackieman Kaguya (/mob/player)
+  src: Jackieman Kaguya (/mob/player)
+  call stack:
+Jackieman Kaguya (/mob/player): Boot()
+runtime error: bad del
+proc name: Ban (/mob/Mod/verb/Ban)
+  source file: 1.9.Admin Commands.dm,183
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): Ban()
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+Wed Dec 28 14:09:33 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (259,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (259,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (259,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (259,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+Wed Dec 28 17:03:28 2011
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+  usr: Noshigaki Uchiha (/mob/player)
+  src: Amaterasu (/obj/amaterassu)
+  call stack:
+Amaterasu (/obj/amaterassu): New(Sand (284,378,2) (/turf/Sand/Middle2))
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+  usr: Noshigaki Uchiha (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): deathclean(0)
+GrandMAster Chunk (/mob/player): death(Noshigaki Uchiha (/mob/player), 0)
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+  usr: Noshigaki Uchiha (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): deathclean(0)
+GrandMAster Chunk (/mob/player): death(Noshigaki Uchiha (/mob/player), 0)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+  usr: 0
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): deathclean(0)
+GrandMAster Chunk (/mob/player): death(Noshigaki Uchiha (/mob/player), 0)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (394,60,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (394,60,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (394,60,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (250,358,3) (/turf/LineTraining), 1)
+Wed Dec 28 18:03:37 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (250,358,3) (/turf/LineTraining), 1)
+Warning: type read from file (/mob/GM/verb/Edit) is not defined
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+Wed Dec 28 21:21:25 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3044
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+Thu Dec 29 01:17:16 2011
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): greatsicklingwind()
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (255,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (255,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (255,358,3) (/turf/LineTraining), 1)
+runtime error: Cannot modify null.busy.
+proc name: projectilef (/obj/proc/projectilef)
+  source file: 1.5.Procs.dm,3124
+  usr: 0
+  src: Shadow Fist (/obj/shadowfist)
+  call stack:
+Shadow Fist (/obj/shadowfist): projectilef(Zard Nara (/mob/player), null, 42, null)
+runtime error: Cannot read null.village
+proc name: tmoving (/obj/dragonsstorm/proc/tmoving)
+  source file: Wind's Jutsus.dm,363
+  usr: null
+  src: the dragonsstorm (/obj/dragonsstorm)
+  call stack:
+the dragonsstorm (/obj/dragonsstorm): tmoving(3)
+runtime error: Cannot read null.loc
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,408
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot read null.loc
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,407
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot read null.loc
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,406
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot execute null.death().
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,415
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot read null.loc
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,408
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot read null.loc
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,407
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot execute null.death().
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,415
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot read null.loc
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,408
+  usr: Domy Wind (/mob/player)
+  src: Domy Wind (/mob/player)
+  call stack:
+Domy Wind (/mob/player): Bump(null)
+runtime error: Cannot execute null.death().
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,415
+Warning: type read from file (/mob/Mod/verb/OOC) is not defined
+Thu Dec 29 02:30:48 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+Warning: type read from file (/mob/GM/verb/Edit) is not defined
+Thu Dec 29 04:18:07 2011
+runtime error: Cannot execute null.punchanimation().
+proc name: sixtyfour (/mob/proc/sixtyfour)
+  source file: Hyuuga Jutsus.dm,377
+runtime error: Cannot read null.clan
+proc name: Click (/obj/Click)
+  source file: Iron Jutsus.dm,404
+runtime error: Cannot read null.clan
+proc name: Click (/obj/Click)
+  source file: Iron Jutsus.dm,404
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+Thu Dec 29 08:14:35 2011
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /turf/Void/Void1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /turf/Void/Void1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/breakable/Shuriken/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/sicklewind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/breakable/Kunai/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/log/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/breakable/Kunai/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: Cannot read null.village
+proc name: tmoving (/obj/dragonsstorm/proc/tmoving)
+  source file: Wind's Jutsus.dm,363
+runtime error: Cannot modify null.turns.
+proc name: Bump (/mob/player/Bump)
+  source file: 1.6.Mobs.dm,181
+runtime error: undefined variable /obj/sandstormwind/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/sandstormwind/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/bonespike/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/sandstormwind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/sicklewind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/windpressureblast/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/sicklewind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+BYOND Error: failed to certify Jackieman
+Thu Dec 29 09:15:29 2011
+runtime error: Cannot read null.village
+proc name: Write (/obj/Kage_Papers/verb/zd)
+  source file: 3.0 Kage.dm,55
+runtime error: undefined variable /obj/sicklewind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/sandstormwind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/dragonsstorm/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: Cannot read null.village
+proc name: Recruit Missing-Nin (/mob/Kage/verb/Recruit_Missing_Nin)
+  source file: 3.0 Kage.dm,303
+Thu Dec 29 10:32:52 2011
+runtime error: Cannot read null.village
+proc name: Bump (/mob/Clone/sandclone/Bump)
+  source file: 1.6.Mobs.dm,1759
+runtime error: Cannot read null.village
+proc name: Bump (/mob/Clone/sandclone/Bump)
+  source file: 1.6.Mobs.dm,1759
+runtime error: Cannot read null.village
+proc name: Bump (/mob/Clone/sandclone/Bump)
+  source file: 1.6.Mobs.dm,1759
+runtime error: Cannot read null.village
+proc name: Bump (/mob/Clone/sandclone/Bump)
+  source file: 1.6.Mobs.dm,1759
+runtime error: Cannot read null.village
+proc name: Bump (/mob/Clone/sandclone/Bump)
+  source file: 1.6.Mobs.dm,1759
+runtime error: Cannot read null.village
+proc name: Bump (/mob/Clone/sandclone/Bump)
+  source file: 1.6.Mobs.dm,1759
+runtime error: Cannot read null.village
+proc name: Bump (/mob/Clone/sandclone/Bump)
+  source file: 1.6.Mobs.dm,1759
+Warning: type read from file (/mob/GM/verb/Edit) is not defined
+Thu Dec 29 11:33:33 2011
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3059
+Thu Dec 29 12:44:53 2011
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+runtime error: Cannot modify null.busy.
+proc name: projectilef (/obj/proc/projectilef)
+  source file: 1.5.Procs.dm,3124
+Thu Dec 29 14:03:12 2011
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+runtime error: Cannot read null.verbs
+proc name: Remove Admin (/mob/Owner/verb/Remove_Admin)
+  source file: 1.9.Admin Commands.dm,592
+  usr: Odko Uzumaki (/mob/player)
+  src: Odko Uzumaki (/mob/player)
+  call stack:
+Odko Uzumaki (/mob/player): Remove Admin()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Mity (/mob/player)
+  src: Mity (/mob/player)
+  call stack:
+Mity (/mob/player): greatsicklingwind()
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1435
+Thu Dec 29 15:17:29 2011
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: undefined variable /obj/sandstormwind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+runtime error: undefined variable /obj/sicklewind/var/mission
+proc name: Entered (/area/DropToDeath/Entered)
+  source file: 2.0.Turfs.dm,599
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: World Save (/mob/GM/verb/World_Save)
+  source file: 1.9.Admin Commands.dm,315
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): World Save()
+Fri Dec 30 18:18:40 2011
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+  usr: Odko (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): deathclean(0)
+GrandMAster Chunk (/mob/player): death(Odko (/mob/player), 0)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3062
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (255,358,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3062
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (254,358,3) (/turf/LineTraining), 1)
+runtime error: Cannot modify null.freeze.
+proc name: Bump (/obj/wire/Bump)
+  source file: 2.3.Effects.dm,591
+  usr: 0
+  src: Triple Windmill Blade (/obj/wire)
+  call stack:
+Triple Windmill Blade (/obj/wire): Bump(null)
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Hebert (/mob/player)
+  src: Hebert (/mob/player)
+  call stack:
+Hebert (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Hebert (/mob/player)
+  src: Hebert (/mob/player)
+  call stack:
+Hebert (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Hebert (/mob/player)
+  src: Hebert (/mob/player)
+  call stack:
+Hebert (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: Hebert (/mob/player)
+  src: Hebert (/mob/player)
+  call stack:
+Hebert (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: Hebert (/mob/player)
+  src: Hebert (/mob/player)
+  call stack:
+Hebert (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: Hebert (/mob/player)
+  src: Hebert (/mob/player)
+  call stack:
+Hebert (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+  usr: GrandMAster Chunk (/mob/player)
+  src: GrandMAster Chunk (/mob/player)
+  call stack:
+GrandMAster Chunk (/mob/player): greatsicklingwind()
+runtime error: Cannot read 0.level
+proc name: powexp (/mob/proc/powexp)
+  source file: 1.5.Procs.dm,1910
+  usr: 0
+  src: (NPC)Myouji(Sand) (/mob/NPC/RandomNPC/sandcombatguy)
+  call stack:
+(NPC)Myouji(Sand) (/mob/NPC/RandomNPC/sandcombatguy): powexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal((NPC)Myouji(Sand) (/mob/NPC/RandomNPC/sandcombatguy))
+Boar(Animal) (/mob/Animal/Boar): death((NPC)Myouji(Sand) (/mob/NPC/RandomNPC/sandcombatguy), 0)
+the windsword (/obj/windsword): projectile((NPC)Myouji(Sand) (/mob/NPC/RandomNPC/sandcombatguy), Boar(Animal) (/mob/Animal/Boar), 113)
+the windsword (/obj/windsword): Bump(Boar(Animal) (/mob/Animal/Boar))
+the windsword (/obj/windsword): Move(Tree (205,159,2) (/turf/Tree/tree), 8)
+the windsword (/obj/windsword): Move(Tree (205,159,2) (/turf/Tree/tree), 8)
+(NPC)Myouji(Sand) (/mob/NPC/RandomNPC/sandcombatguy): windsword()
+(NPC)Myouji(Sand) (/mob/NPC/RandomNPC/sandcombatguy): combatproc()
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+  usr: Odko (/mob/player)
+  src: Kikiomie Uchiha (/mob/player)
+  call stack:
+Kikiomie Uchiha (/mob/player): deathclean(0)
+Kikiomie Uchiha (/mob/player): death(Odko (/mob/player), 0)
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+  usr: Odko (/mob/player)
+  src: Kikiomie Uchiha (/mob/player)
+  call stack:
+Kikiomie Uchiha (/mob/player): deathclean(0)
+Kikiomie Uchiha (/mob/player): death(Odko (/mob/player), 0)
+runtime error: Cannot modify Cancel.rank.
+proc name: Appoint Kage (/mob/Owner/verb/Appoint_Kage)
+  source file: 1.9.Admin Commands.dm,878
+  usr: Odko (/mob/player)
+  src: Odko (/mob/player)
+  call stack:
+Odko (/mob/player): Appoint Kage()
+runtime error: Cannot read 0.level
+proc name: agiexp (/mob/proc/agiexp)
+  source file: 1.5.Procs.dm,1958
+  usr: 0
+  src: (NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy)
+  call stack:
+(NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy): agiexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal((NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy))
+Boar(Animal) (/mob/Animal/Boar): death((NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy), 0)
+the windsword (/obj/windsword): projectile((NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy), Boar(Animal) (/mob/Animal/Boar), 114)
+the windsword (/obj/windsword): Bump(Boar(Animal) (/mob/Animal/Boar))
+the windsword (/obj/windsword): Move(Sand (186,181,2) (/turf/Sand/Middle), 4)
+the windsword (/obj/windsword): Move(Sand (186,181,2) (/turf/Sand/Middle), 4)
+(NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy): windsword()
+(NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy): combatproc()
+runtime error: Cannot read 0.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: 0
+  src: (NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy)
+  call stack:
+(NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy): conexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal((NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy))
+Boar(Animal) (/mob/Animal/Boar): death((NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy), 0)
+the windsword (/obj/windsword): projectile((NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy), Boar(Animal) (/mob/Animal/Boar), 114)
+the windsword (/obj/windsword): Bump(Boar(Animal) (/mob/Animal/Boar))
+the windsword (/obj/windsword): Move(Sand (186,181,2) (/turf/Sand/Middle), 4)
+the windsword (/obj/windsword): Move(Sand (186,181,2) (/turf/Sand/Middle), 4)
+(NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy): windsword()
+(NPC)Toshiyuki(Sand) (/mob/NPC/RandomNPC/sandcombatguy): combatproc()
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: null
+  src: Masaomi Uchiha (/mob/player)
+  call stack:
+Masaomi Uchiha (/mob/player): conexp()
+: waterwalk()
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+(NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump((NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the violentwindpalm (/obj/violentwindpalm): Move(Dirt (347,75,2) (/turf/Dirt/Grass), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Dirt (347,75,2) (/turf/Dirt/Grass), 8)
+runtime error: Cannot read 0.level
+proc name: agiexp (/mob/proc/agiexp)
+  source file: 1.5.Procs.dm,1958
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): agiexp()
+(NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump((NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the violentwindpalm (/obj/violentwindpalm): Move(Dirt (347,75,2) (/turf/Dirt/Grass), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Dirt (347,75,2) (/turf/Dirt/Grass), 8)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+(NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump((NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the violentwindpalm (/obj/violentwindpalm): Move(Dirt (347,75,2) (/turf/Dirt/Grass), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Dirt (347,75,2) (/turf/Dirt/Grass), 8)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+(NPC)Myouji(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the sicklewind (/obj/sicklewind): projectile(DaNewMiniChunk (/mob/player), (NPC)Myouji(Sound) (/mob/NPC/RandomNPC/soundcombatguy), 19)
+the sicklewind (/obj/sicklewind): Bump((NPC)Myouji(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the sicklewind (/obj/sicklewind): Move(Dirt (370,31,2) (/turf/Dirt/Middle), 2)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+(NPC)Ryuujin(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the windsword (/obj/windsword): projectile(DaNewMiniChunk (/mob/player), (NPC)Ryuujin(Sound) (/mob/NPC/RandomNPC/soundcombatguy), 107)
+the windsword (/obj/windsword): Bump((NPC)Ryuujin(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the windsword (/obj/windsword): Move(Grass (352,89,2) (/turf/Grass/Middle), 2)
+the windsword (/obj/windsword): Move(Grass (352,89,2) (/turf/Grass/Middle), 2)
+DaNewMiniChunk (/mob/player): windsword()
+DaNewMiniChunk (/mob/player): hotslotproc("Wind Sword")
+DaNewMiniChunk (/mob/player): hotslot8()
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: null
+  src: Masaomi Uchiha (/mob/player)
+  call stack:
+Masaomi Uchiha (/mob/player): conexp()
+: waterwalk()
+runtime error: Cannot read null.key
+proc name: Boot (/mob/Mod/verb/Boot)
+  source file: 1.9.Admin Commands.dm,52
+  usr: Amad (/mob/player)
+  src: Amad (/mob/player)
+  call stack:
+Amad (/mob/player): Boot()
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(DaNewMiniChunk (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(DaNewMiniChunk (/mob/player), 0)
+Ripping Gale (/obj/galeslice): projectilep(DaNewMiniChunk (/mob/player), Boar(Animal) (/mob/Animal/Boar), 129)
+Ripping Gale (/obj/galeslice): Bump(Boar(Animal) (/mob/Animal/Boar))
+Ripping Gale (/obj/galeslice): Move(Sand (194,178,2) (/turf/Sand/Middle), 8)
+runtime error: Cannot read 0.level
+proc name: defexp (/mob/proc/defexp)
+  source file: 1.5.Procs.dm,1934
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): defexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(DaNewMiniChunk (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(DaNewMiniChunk (/mob/player), 0)
+Ripping Gale (/obj/galeslice): projectilep(DaNewMiniChunk (/mob/player), Boar(Animal) (/mob/Animal/Boar), 129)
+Ripping Gale (/obj/galeslice): Bump(Boar(Animal) (/mob/Animal/Boar))
+Ripping Gale (/obj/galeslice): Move(Sand (194,178,2) (/turf/Sand/Middle), 8)
+runtime error: Cannot read 0.level
+proc name: vitexp (/mob/proc/vitexp)
+  source file: 1.5.Procs.dm,1887
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): vitexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(DaNewMiniChunk (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(DaNewMiniChunk (/mob/player), 0)
+Ripping Gale (/obj/galeslice): projectilep(DaNewMiniChunk (/mob/player), Boar(Animal) (/mob/Animal/Boar), 129)
+Ripping Gale (/obj/galeslice): Bump(Boar(Animal) (/mob/Animal/Boar))
+Ripping Gale (/obj/galeslice): Move(Sand (194,178,2) (/turf/Sand/Middle), 8)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+(NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump((NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+(NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump((NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): strexp()
+(NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump((NPC)Lark(Sound) (/mob/NPC/RandomNPC/soundcombatguy))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+runtime error: Cannot read 0.level
+proc name: defexp (/mob/proc/defexp)
+  source file: 1.5.Procs.dm,1934
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): defexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(DaNewMiniChunk (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump(Boar(Animal) (/mob/Animal/Boar))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+runtime error: Cannot read 0.level
+proc name: agiexp (/mob/proc/agiexp)
+  source file: 1.5.Procs.dm,1958
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): agiexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(DaNewMiniChunk (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump(Boar(Animal) (/mob/Animal/Boar))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+runtime error: Cannot read 0.level
+proc name: vitexp (/mob/proc/vitexp)
+  source file: 1.5.Procs.dm,1887
+  usr: 0
+  src: DaNewMiniChunk (/mob/player)
+  call stack:
+DaNewMiniChunk (/mob/player): vitexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(DaNewMiniChunk (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(DaNewMiniChunk (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump(Boar(Animal) (/mob/Animal/Boar))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (300,70,2) (/turf/Tree/tree6), 8)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: vitexp (/mob/proc/vitexp)
+  source file: 1.5.Procs.dm,1887
+runtime error: Cannot read 0.level
+proc name: defexp (/mob/proc/defexp)
+  source file: 1.5.Procs.dm,1934
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+Sat Dec 31 02:38:30 2011
+runtime error: Cannot read null.key
+proc name: Boot (/mob/Mod/verb/Boot)
+  source file: 1.9.Admin Commands.dm,52
+BYOND Error: failed to certify Braineak
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: Cannot modify Cancel.rank.
+proc name: Appoint Kage (/mob/Owner/verb/Appoint_Kage)
+  source file: 1.9.Admin Commands.dm,764
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: Cannot read 0.level
+proc name: powexp (/mob/proc/powexp)
+  source file: 1.5.Procs.dm,1910
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: Cannot read null.village
+proc name: New (/obj/amaterassu/New)
+  source file: 1.8.Attack Objects.dm,880
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: pick() from empty list
+proc name: deathclean (/mob/proc/deathclean)
+  source file: 1.5.Procs.dm,1437
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: Cannot read 0.level
+proc name: vitexp (/mob/proc/vitexp)
+  source file: 1.5.Procs.dm,1887
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: agiexp (/mob/proc/agiexp)
+  source file: 1.5.Procs.dm,1958
+runtime error: Cannot read 0.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: undefined variable /obj/pylon/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/pylon/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+Sat Dec 31 03:50:34 2011
+runtime error: Cannot read 0.level
+proc name: powexp (/mob/proc/powexp)
+  source file: 1.5.Procs.dm,1910
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: defexp (/mob/proc/defexp)
+  source file: 1.5.Procs.dm,1934
+runtime error: Cannot read 0.level
+proc name: agiexp (/mob/proc/agiexp)
+  source file: 1.5.Procs.dm,1958
+runtime error: Cannot read 0.level
+proc name: vitexp (/mob/proc/vitexp)
+  source file: 1.5.Procs.dm,1887
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: Cannot read 0.level
+proc name: powexp (/mob/proc/powexp)
+  source file: 1.5.Procs.dm,1910
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: undefined variable /turf/Buildings/Poster1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /turf/Buildings/Poster1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: Reboot (/mob/GM/verb/Reboot)
+  source file: 1.9.Admin Commands.dm,387
+  usr: Shiraz Kaguya (/mob/player)
+  src: Shiraz Kaguya (/mob/player)
+  call stack:
+Shiraz Kaguya (/mob/player): Reboot()
+runtime error: Cannot modify null.freeze.
+proc name: Pick (/obj/weed/verb/Pick)
+  source file: 3.1 Missions.dm,123
+runtime error: Cannot read 0.level
+proc name: agiexp (/mob/proc/agiexp)
+  source file: 1.5.Procs.dm,1958
+  usr: 0
+  src: Noob (/mob/player)
+  call stack:
+Noob (/mob/player): agiexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(Noob (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(Noob (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump(Boar(Animal) (/mob/Animal/Boar))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (245,170,2) (/turf/Tree/tree), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (245,170,2) (/turf/Tree/tree), 8)
+runtime error: Cannot read 0.level
+proc name: defexp (/mob/proc/defexp)
+  source file: 1.5.Procs.dm,1934
+  usr: 0
+  src: Noob (/mob/player)
+  call stack:
+Noob (/mob/player): defexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(Noob (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(Noob (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump(Boar(Animal) (/mob/Animal/Boar))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (245,170,2) (/turf/Tree/tree), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (245,170,2) (/turf/Tree/tree), 8)
+runtime error: Cannot read 0.level
+proc name: agiexp (/mob/proc/agiexp)
+  source file: 1.5.Procs.dm,1958
+  usr: 0
+  src: Noob (/mob/player)
+  call stack:
+Noob (/mob/player): agiexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal(Noob (/mob/player))
+Boar(Animal) (/mob/Animal/Boar): death(Noob (/mob/player), 0)
+the violentwindpalm (/obj/violentwindpalm): Bump(Boar(Animal) (/mob/Animal/Boar))
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (245,170,2) (/turf/Tree/tree), 8)
+the violentwindpalm (/obj/violentwindpalm): Move(Tree (245,170,2) (/turf/Tree/tree), 8)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (277,352,2) (/turf/Tree/tree), 8)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (277,352,2) (/turf/Tree/tree), 8)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (351,371,2) (/turf/Tree/tree3), 1)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (351,371,2) (/turf/Tree/tree3), 1)
+runtime error: undefined variable /turf/Void/Void1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision( (401,89,2) (/turf/Void/Void1), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump( (401,89,2) (/turf/Void/Void1))
+Bone Bullets (/obj/bonebullet2): Move( (401,89,2) (/turf/Void/Void1), 4)
+runtime error: undefined variable /turf/Void/Void1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision( (401,89,2) (/turf/Void/Void1), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump( (401,89,2) (/turf/Void/Void1))
+Bone Bullets (/obj/bonebullet2): Move( (401,89,2) (/turf/Void/Void1), 4)
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+  usr: 0
+  src: the katsiksjo Uchiha (/mob/player)
+  call stack:
+the katsiksjo Uchiha (/mob/player): strexp()
+(NPC)Ryuujin(Leaf) (/mob/NPC/RandomNPC/leafcombatguy): death(the katsiksjo Uchiha (/mob/player), 0)
+Sand (289,337,2) (/turf/Sand/Middle2): burning(the katsiksjo Uchiha (/mob/player), 10)
+Sat Dec 31 04:51:05 2011
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: null
+  src: Ichirou Hayate2 (/mob/player)
+  call stack:
+Ichirou Hayate2 (/mob/player): conexp()
+: waterwalk()
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (112,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (113,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (112,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Kunai (/obj/eKunai)
+  call stack:
+Kunai (/obj/eKunai): collision(the projectiletrainingacad (/obj/projectiletrainingacad), "kunai", 6, 4, 4, 4)
+Kunai (/obj/eKunai): Bump(the projectiletrainingacad (/obj/projectiletrainingacad))
+Kunai (/obj/eKunai): Move( (112,176,3) (/turf/LineTraining), 1)
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the density (/obj/density), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the density (/obj/density))
+Bone Bullets (/obj/bonebullet2): Move(  (282,330,2) (/turf/Town_Objects/fence), 1)
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the density (/obj/density), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the density (/obj/density))
+Bone Bullets (/obj/bonebullet2): Move(  (282,330,2) (/turf/Town_Objects/fence), 1)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: Cannot read 0.level
+proc name: vitexp (/mob/proc/vitexp)
+  source file: 1.5.Procs.dm,1887
+runtime error: Cannot read 0.level
+proc name: defexp (/mob/proc/defexp)
+  source file: 1.5.Procs.dm,1934
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,159
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,160
+runtime error: Cannot read null.loc
+proc name: greatsicklingwind (/mob/proc/greatsicklingwind)
+  source file: Wind's Jutsus.dm,161
+runtime error: Cannot read 0.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read 0.level
+proc name: strexp (/mob/proc/strexp)
+  source file: 1.5.Procs.dm,1866
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/breakable/Shuriken/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/breakable/Shuriken/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/bonespike/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/bonespike/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/breakable/Shuriken/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/breakable/Shuriken/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read null.x
+proc name: Summon To Spawn (/mob/Mod/verb/Summon_To_Spawn)
+  source file: 1.9.Admin Commands.dm,24
+runtime error: undefined variable /obj/breakable/Shuriken/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/ironspikes/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read 0.level
+proc name: powexp (/mob/proc/powexp)
+  source file: 1.5.Procs.dm,1910
+runtime error: undefined variable /obj/Death_Viewing/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot modify null.busy.
+proc name: sandburial (/mob/proc/sandburial)
+  source file: Sand's Jutsus.dm,193
+Sat Dec 31 05:51:56 2011
+runtime error: Cannot read null.clan
+proc name: Click (/obj/Click)
+  source file: Iron Jutsus.dm,404
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+Warning: further proc crash messages are being suppressed to prevent overload...
+Sat Dec 31 11:09:09 2011
+Infinite loop suspected--switching proc to background.
+If it is not an infinite loop, either do 'set background=1' or set world.loop_checks=0.
+proc name: Reboot (/mob/GM/verb/Reboot)
+  source file: 1.9.Admin Commands.dm,387
+  usr: Cursed Uchiha (/mob/player)
+  src: Cursed Uchiha (/mob/player)
+  call stack:
+Cursed Uchiha (/mob/player): Reboot()
+runtime error: Cannot read 0.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: 0
+  src: (NPC)Togourou(Sand) (/mob/NPC/RandomNPC/sandcombatguy)
+  call stack:
+(NPC)Togourou(Sand) (/mob/NPC/RandomNPC/sandcombatguy): conexp()
+Boar(Animal) (/mob/Animal/Boar): deathanimal((NPC)Togourou(Sand) (/mob/NPC/RandomNPC/sandcombatguy))
+Boar(Animal) (/mob/Animal/Boar): death((NPC)Togourou(Sand) (/mob/NPC/RandomNPC/sandcombatguy), 0)
+the windsword (/obj/windsword): projectile((NPC)Togourou(Sand) (/mob/NPC/RandomNPC/sandcombatguy), Boar(Animal) (/mob/Animal/Boar), 135)
+the windsword (/obj/windsword): Bump(Boar(Animal) (/mob/Animal/Boar))
+the windsword (/obj/windsword): Move(Sand (104,73,2) (/turf/Sand/Middle3), 4)
+the windsword (/obj/windsword): Move(Sand (104,73,2) (/turf/Sand/Middle3), 4)
+(NPC)Togourou(Sand) (/mob/NPC/RandomNPC/sandcombatguy): windsword()
+(NPC)Togourou(Sand) (/mob/NPC/RandomNPC/sandcombatguy): combatproc()
+runtime error: Cannot read null.village
+proc name: Recruit Missing-Nin (/mob/Kage/verb/Recruit_Missing_Nin)
+  source file: 3.0 Kage.dm,305
+  usr: Kikiomie Ultra (/mob/player)
+  src: Kikiomie Ultra (/mob/player)
+  call stack:
+Kikiomie Ultra (/mob/player): Recruit Missing-Nin()
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: null
+  src: Koster Uchiha (/mob/player)
+  call stack:
+Koster Uchiha (/mob/player): conexp()
+: waterwalk()
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: null
+  src: Koster Uchiha (/mob/player)
+  call stack:
+Koster Uchiha (/mob/player): conexp()
+: waterwalk()
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: null
+  src: Koster Uchiha (/mob/player)
+  call stack:
+Koster Uchiha (/mob/player): conexp()
+: waterwalk()
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (282,188,2) (/turf/Tree/tree3), 2)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (282,188,2) (/turf/Tree/tree3), 2)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet)
+  call stack:
+Bone Bullets (/obj/bonebullet): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet): Move(Tree (300,24,2) (/turf/Tree/tree6), 8)
+runtime error: Cannot read null.level
+proc name: conexp (/mob/proc/conexp)
+  source file: 1.5.Procs.dm,1982
+  usr: null
+  src: Czarek Uzumaki (/mob/player)
+  call stack:
+Czarek Uzumaki (/mob/player): conexp()
+: waterwalk()
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the density (/obj/density), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the density (/obj/density))
+Bone Bullets (/obj/bonebullet2): Move(  (375,34,2) (/turf/Town_Objects/fence), 2)
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the density (/obj/density), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the density (/obj/density))
+Bone Bullets (/obj/bonebullet2): Move(  (375,34,2) (/turf/Town_Objects/fence), 2)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (351,371,2) (/turf/Tree/tree3), 1)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet2): Move(Tree (351,371,2) (/turf/Tree/tree3), 1)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet)
+  call stack:
+Bone Bullets (/obj/bonebullet): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet): Move(Tree (276,38,2) (/turf/Tree/tree), 4)
+runtime error: undefined variable /turf/Void/Void1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision( (401,92,2) (/turf/Void/Void1), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump( (401,92,2) (/turf/Void/Void1))
+Bone Bullets (/obj/bonebullet2): Move( (401,92,2) (/turf/Void/Void1), 4)
+runtime error: undefined variable /turf/Void/Void1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision( (401,92,2) (/turf/Void/Void1), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump( (401,92,2) (/turf/Void/Void1))
+Bone Bullets (/obj/bonebullet2): Move( (401,92,2) (/turf/Void/Void1), 4)
+runtime error: undefined variable /turf/Town_Objects/fence1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(  (285,322,2) (/turf/Town_Objects/fence1), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(  (285,322,2) (/turf/Town_Objects/fence1))
+Bone Bullets (/obj/bonebullet2): Move(  (285,322,2) (/turf/Town_Objects/fence1), 2)
+runtime error: undefined variable /turf/Town_Objects/fence1/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet2)
+  call stack:
+Bone Bullets (/obj/bonebullet2): collision(  (285,322,2) (/turf/Town_Objects/fence1), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet2): Bump(  (285,322,2) (/turf/Town_Objects/fence1))
+Bone Bullets (/obj/bonebullet2): Move(  (285,322,2) (/turf/Town_Objects/fence1), 2)
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+  usr: 0
+  src: Bone Bullets (/obj/bonebullet)
+  call stack:
+Bone Bullets (/obj/bonebullet): collision(the tree (/obj/tree), "bone bullets", 6, 4, 4, 4)
+Bone Bullets (/obj/bonebullet): Bump(the tree (/obj/tree))
+Bone Bullets (/obj/bonebullet): Move(Tree (348,37,2) (/turf/Tree/tree6), 2)
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read null.isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /turf/Misc/cactus/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /turf/Misc/cactus/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot modify null.moving.
+proc name: darkpiercingbolt (/mob/proc/darkpiercingbolt)
+  source file: Black Lightning Jutsus.dm,90
+Sat Dec 31 12:09:10 2011
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/tree/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/density/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /turf/Cliff/Bottom/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /turf/Cliff/Bottom/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot modify null.moving.
+proc name: darkpiercingbolt (/mob/proc/darkpiercingbolt)
+  source file: Black Lightning Jutsus.dm,90
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: undefined variable /obj/projectiletrainingacad/var/isiron
+proc name: collision (/obj/proc/collision)
+  source file: 1.5.Procs.dm,3068
+runtime error: Cannot read 0.level
+proc name: defexp (/mob/proc/defexp)
+  source file: 1.5.Procs.dm,1934

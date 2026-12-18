@@ -1,0 +1,8583 @@
+OBJECT ICON REPORT
+==================
+
+[OBJECT] /obj/projectiletraining
+    icon       = training.dmi
+    icon_state = aim
+
+[OBJECT] /obj/deflect
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Leaf_Flak_Jacket/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/graffitispawner/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/verb/var/tmp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/kaguya/Finger_Bullets
+    icon       = (null)
+    icon_state = bonebullet
+
+[OBJECT] /turf/Arena/wall22222222
+    icon       = (null)
+    icon_state = wall22222222
+
+[OBJECT] /turf/Canoe/one
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kaiten/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillvill1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillvill2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillvill3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillvill4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillspeedmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/arena
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/wind/Dragons_Storm
+    icon       = (null)
+    icon_state = dragons storm
+
+[OBJECT] /obj/jutsu/iron
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /area
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Left_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/Lost_Cat/proc/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shukakus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanback
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Def_Dummy
+    icon       = Def Dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Great_Dragon_Flames
+    icon       = (null)
+    icon_state = great dragon flames
+
+[OBJECT] /turf/Buildings/uchihahouse
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /atom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/yangt
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Half_Helmet/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/roberttt
+    icon       = (null)
+    icon_state = roberttt
+
+[OBJECT] /obj/items/equippable/Green_Shirt
+    icon       = Shirt Green.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark
+    icon       = darken.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays
+    icon       = stormreleaseparayisingfield.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffin/five
+    icon       = (null)
+    icon_state = 5
+
+[OBJECT] /turf/Canoe/two
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireballcharge
+    icon       = fireball.dmi
+    icon_state = charge
+
+[OBJECT] /obj/items/equippable/Serpent_Belt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Combat_Armor
+    icon       = Combat Armor.dmi
+    icon_state = 
+
+[OBJECT] /world/proc/var/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/log2
+    icon       = mapeasy.dmi
+    icon_state = log
+
+[OBJECT] /obj/items/Secret_Scroll_I/verb/new/obj/jutsu/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/blacklightning/Black_Bolt_Bomb
+    icon       = (null)
+    icon_state = black bolt bomb
+
+[OBJECT] /obj/fireballl/left
+    icon       = (null)
+    icon_state = left
+
+[OBJECT] /mob/Clone/clone
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shadowsewing/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/galeslice/var/leftie
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Lost_Cat/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/paper
+    icon       = (null)
+    icon_state = paper
+
+[OBJECT] /obj/stormreleaseparayisingfield
+    icon       = stormreleaseparayisingfield.dmi
+    icon_state = main
+
+[OBJECT] /client/var/list/var/obj/radar/blit/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Agi_Dummy
+    icon       = Agi Dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu/uchiha/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Merchants_Hat/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/blacklightning/Dark_Piercing_Bolt
+    icon       = (null)
+    icon_state = dark piercing bolt
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/wind
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /proc/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Katana/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hudbuttons/Betrayal
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/shadowclone/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffin/four
+    icon       = (null)
+    icon_state = 4
+
+[OBJECT] /turf/Buildings/police
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/konentrance
+    icon       = kon entrance.png
+    icon_state = (null)
+
+[OBJECT] /obj/lightningbolt
+    icon       = lightningtrail.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/cLoad
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/blacklightningchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/nara/Shadow_Imitation
+    icon       = (null)
+    icon_state = shadow imitation
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/White_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Sharingan1
+    icon       = (null)
+    icon_state = sharingan1
+
+[OBJECT] /obj/jutsu/uchiha/Sharingan2
+    icon       = (null)
+    icon_state = sharingan2
+
+[OBJECT] /obj/jutsu/uchiha/Sharingan3
+    icon       = (null)
+    icon_state = sharingan3
+
+[OBJECT] /obj/jutsu/uchiha/Sharinganm
+    icon       = (null)
+    icon_state = sharingan3
+
+[OBJECT] /obj/items/equippable/Serpent_Belt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sunglasses/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffinb/one
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/leehair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Advanced_Tracker/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/iron
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/mountainc
+    icon       = mountainc.dmi
+    icon_state = (null)
+
+[OBJECT] /world/proc/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Skin/tan
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/MissonMob/Shizune
+    icon       = (null)
+    icon_state = Shizune
+
+[OBJECT] /turf/Darkness/alpha100
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Darkness/alpha150
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Soundhouse1
+    icon       = Sound house 1.png
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Soundhouse2
+    icon       = Sound house 2.png
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Soundhouse3
+    icon       = Sound house 3.png
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Soundhouse4
+    icon       = Sound house 4.png
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Soundhouse5
+    icon       = Sound house 5.png
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall222222
+    icon       = (null)
+    icon_state = wall222222
+
+[OBJECT] /mob/tutorial/question/verb/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/var/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Darkness/alpha200
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Darkness/alpha250
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Darkness/alpha270
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/Lost_Cat
+    icon       = cat.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffinb/six
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/kimimarohair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sandc/Sand_Burial
+    icon       = (null)
+    icon_state = sand burial
+
+[OBJECT] /turf/InsideKonoha/bed111
+    icon       = (null)
+    icon_state = bed111
+
+[OBJECT] /obj/weed/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffinb/two
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/akatsukisuit
+    icon       = Akatsuki Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand
+    icon       = Inside Sand.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/bed222
+    icon       = (null)
+    icon_state = bed222
+
+[OBJECT] /obj/items/equippable/Mist_Demon_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Narutos_Jacket/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sanddown
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leaf/Kyuubi_Mode
+    icon       = (null)
+    icon_state = kyuubi mode
+
+[OBJECT] /turf/tutenter8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Fire_Bomb/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/treeo/t10
+    icon       = (null)
+    icon_state = 10
+
+[OBJECT] /obj/treeo/t11
+    icon       = (null)
+    icon_state = 11
+
+[OBJECT] /obj/treeo/t12
+    icon       = (null)
+    icon_state = 12
+
+[OBJECT] /obj/treeo/t13
+    icon       = (null)
+    icon_state = 13
+
+[OBJECT] /obj/treeo/t14
+    icon       = (null)
+    icon_state = 14
+
+[OBJECT] /obj/treeo/t15
+    icon       = (null)
+    icon_state = 15
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/kaguya
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shoes/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bars/healthbar/var
+    icon       = (null)
+    icon_state = num2text(percent)
+
+[OBJECT] /mob/proc/var/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireball
+    icon       = fireball.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/clanskill1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/clanskill2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/clanskill3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/clanskill4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/clanskill5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/clanskill6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /area/Sandstorm/full
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/LineTraining
+    icon       = training.dmi
+    icon_state = line
+
+[OBJECT] /obj/items/equippable/Green_Jump_Suit
+    icon       = Green Jump Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/fireb/sfireball2
+    icon       = fireball.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/fireb/sfireball3
+    icon       = fireball.dmi
+    icon_state = middle
+
+[OBJECT] /obj/fireb/sfireball4
+    icon       = fireball.dmi
+    icon_state = middle
+
+[OBJECT] /obj/fireb/sfireball5
+    icon       = fireballlarge.dmi
+    icon_state = middle
+
+[OBJECT] /obj/jutsu/wind/Great_Sickling_Wind
+    icon       = (null)
+    icon_state = great sickling wind
+
+[OBJECT] /obj/jutsu/uchiha/Izanagi
+    icon       = (null)
+    icon_state = izanagi
+
+[OBJECT] /obj/jutsu/soundc/Air_Blast
+    icon       = (null)
+    icon_state = airblast
+
+[OBJECT] /turf/taka_exit
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sound_Leader_Suit
+    icon       = Sound Leader Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Grey_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka3/verb/var/icon/var/icon/var/icon/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterassu
+    icon       = amaterasu.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Straw_Hat/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Kage/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/bed11
+    icon       = (null)
+    icon_state = bed11
+
+[OBJECT] /turf/InsideKonoha/bed22
+    icon       = (null)
+    icon_state = bed22
+
+[OBJECT] /obj/lightningspearend
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cumcannon/north
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/sandclone/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer1/Baki
+    icon       = (null)
+    icon_state = Baki
+
+[OBJECT] /mob/Mod/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena
+    icon       = arena.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/shadowclone
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Hokage_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Akatsuki_Suit/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/One_Use_Tracker/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /world/proc/var/new/obj/usable/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Grass/Right_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shinobi_Headband/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Mod/verb/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Two_Hundred_and_Fifty_Pack_Weaponry
+    icon       = (null)
+    icon_state = 250 Pack Weaponry
+
+[OBJECT] /obj/items/equippable/Grey_Shirt
+    icon       = Shirt Grey.dmi
+    icon_state = (null)
+
+[OBJECT] /proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillwillpower
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillhidemast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/Tsukasa
+    icon       = (null)
+    icon_state = Tsukasa
+
+[OBJECT] /obj/jutsu/uchiha/Eternal_Mangekyou_Sharingan
+    icon       = (null)
+    icon_state = eternal
+
+[OBJECT] /turf/warp/tolocation/upstairtele
+    icon       = (null)
+    icon_state = upstairs
+
+[OBJECT] /obj/breakable/Golden_Spider_Kunai
+    icon       = spiderkunai.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Tan_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Sound_Zone
+    icon       = safezone.dmi
+    icon_state = sound
+
+[OBJECT] /obj/bonewhip
+    icon       = danceclematis.dmi
+    icon_state = bind
+
+[OBJECT] /obj/items/equippable/Chakra_Blade
+    icon       = Chakra Blade.dmi
+    icon_state = inv
+
+[OBJECT] /turf/GM_House/teleport
+    icon       = (null)
+    icon_state = portal
+
+[OBJECT] /obj/firebomb
+    icon       = firebomb.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/windpressureexplosion
+    icon       = effect.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/Burned_Bee_Nest
+    icon       = items.dmi
+    icon_state = Bee Nest
+
+[OBJECT] /obj/jutsu/hyuuga/Empty_Palm
+    icon       = (null)
+    icon_state = empty palm
+
+[OBJECT] /turf/GM_House/heal
+    icon       = (null)
+    icon_state = heal
+
+[OBJECT] /obj/hokagehat
+    icon       = Hokage Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer2/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/windchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/cups
+    icon       = (null)
+    icon_state = cups
+
+[OBJECT] /obj/amaterasu/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Kisame
+    icon       = Akatsuki.dmi
+    icon_state = Kisame
+
+[OBJECT] /mob/MissonMob/Zetsu
+    icon       = (null)
+    icon_state = Zetsu
+
+[OBJECT] /mob/Kid
+    icon       = Kid.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/bars/healthbar
+    icon       = healthbar.dmi
+    icon_state = 100
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/kazekagehouse
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/wavyhair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall222222222
+    icon       = (null)
+    icon_state = wall222222222
+
+[OBJECT] /obj/phoenix
+    icon       = effect.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Skin/black
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/soundc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/herb/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Mist_Coat/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Fire_Bomb/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Dirt/Left_Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Cloud_Clan_Screen
+    icon       = cloudscreen.png
+    icon_state = (null)
+
+[OBJECT] /obj/katana
+    icon       = katana.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Mod
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/facemask
+    icon       = Face Mask.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bone_Sword/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/rasenwinddense
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/icon/var/icon/var/icon/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Advanced_Tracker/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Akatsuki_Suit
+    icon       = Akatsuki Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/airblast/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/viraltt
+    icon       = (null)
+    icon_state = viraltt
+
+[OBJECT] /obj/bloodstep
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspearend/end
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Glasses/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Dirt/Right_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/rapidregen
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Beige_Jacket/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/sandcombatguy
+    icon       = base.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/combatarmor
+    icon       = Combat Armor.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/boarspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffin/seven
+    icon       = (null)
+    icon_state = 7
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer1/Parapa
+    icon       = (null)
+    icon_state = Parapa
+
+[OBJECT] /mob/StandNPC/TempContractor/var/list/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/ironsand
+    icon       = ironrain.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/ramen
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/White_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/leaf
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Right_Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Vibrating_Sound_Drill
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Gas_Bomb/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/kaguya
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/wirebind
+    icon       = wirebind.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/strikingsnake
+    icon       = strikingshadow.dmi
+    icon_state = bind
+
+[OBJECT] /obj/lightningspearend/hitmid
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackfdmg
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonsstorm/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/new/obj/items/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/powplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Waist_Scarf/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillclan1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillclan2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillclan3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/cDelete
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillclan4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillclan5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillclan6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/pantsgreen
+    icon       = Pants Green.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/nara/Shadow_Paralysis
+    icon       = (null)
+    icon_state = shadow paralysis
+
+[OBJECT] /obj/jutsu/kaguya
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/MissonMob/var/new/obj/items/var/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/pantsblue
+    icon       = Pants Blue.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair_Color/custom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Skin/pale
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Bees/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/revenge
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/pines
+    icon       = dancepine.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Combat_Armor/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Heaven_Scroll
+    icon       = (null)
+    icon_state = Heaven Scroll
+
+[OBJECT] /mob/proc/var/var/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/repbar/cloud
+    icon       = cloudrep.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sand_Flak_Jacket/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Grass/Right
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/sandcombatspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackfire
+    icon       = amaterasu.dmi
+    icon_state = pick("1","2")
+
+[OBJECT] /turf/warp/tolocation/akatsuki
+    icon       = (null)
+    icon_state = enter
+
+[OBJECT] /mob/tutorial/iruka3/verb/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/hyuugachoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Grass/Right_Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Hokage_Hat
+    icon       = Hokage Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/mob/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shadowsummon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspearend/tip
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/billboard/sand
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/irukaumino
+    icon       = Iruka.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable
+    icon       = items.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/kyuubi
+    icon       = Kyuubi Chakra.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspearend/hittip
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /obj/items/Tracker/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Smoke_Bomb/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/guardtelesound
+    icon       = (null)
+    icon_state = enterg
+
+[OBJECT] /obj/items/equippable/Blue_Mist_Coat/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/Lost_Cat/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/new/obj/items/new/obj/new/obj
+    icon       = (null)
+    icon_state = 
+
+[OBJECT] /mob/charactermenu/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Smoke_Bomb/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/leafnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/Middle2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/Middle3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Jail/light2
+    icon       = (null)
+    icon_state = light2
+
+[OBJECT] /turf/Jail/light3
+    icon       = (null)
+    icon_state = light3
+
+[OBJECT] /obj/items/equippable/Green_Pants/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/chakratarget
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Jiraiya
+    icon       = (null)
+    icon_state = Jiraiya
+
+[OBJECT] /obj/sandcoffin/center
+    icon       = (null)
+    icon_state = 8
+
+[OBJECT] /obj/skilllevel/hidemast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/galeslice/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Bees
+    icon       = bees.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/willowslash
+    icon       = dancewillow.dmi
+    icon_state = pick("1","2","3","4")
+
+[OBJECT] /obj/jutsu/sand/Violent_Wind_Palm
+    icon       = (null)
+    icon_state = violent wind palm
+
+[OBJECT] /obj/items/equippable/Serpent_Belt
+    icon       = Serpent Belt.dmi
+    icon_state = inv
+
+[OBJECT] /obj/deadbody
+    icon       = (null)
+    icon_state = dead
+
+[OBJECT] /turf/chuninpaper/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Half_Helmet
+    icon       = Half Helmet.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Vibrating_Sound_Drill/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shirt
+    icon       = Shirt Black.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller/Berlin
+    icon       = (null)
+    icon_state = Berlin
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var/new/obj/usable/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /area/Sandstorm/half
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/troj/Lightning_Flash
+    icon       = (null)
+    icon_state = lightning flash
+
+[OBJECT] /obj/items/equippable/Black_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/sand
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/soundc/Vibrating_Sound_Drill
+    icon       = (null)
+    icon_state = vibrating sound drill
+
+[OBJECT] /mob/Kage/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bluemistcoat
+    icon       = Blue Mist Coat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Two_Hundred_and_Fifty_Pack_Weaponry/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonewhip/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Chakra_Barrier/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound
+    icon       = Inside Sound.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shinobi_Headband/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Right_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shukakus/end
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/clothmask
+    icon       = Cloth Mask.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/blacklightning/Black_Raikiri
+    icon       = (null)
+    icon_state = black raikiri
+
+[OBJECT] /obj/jutsu/iron/Iron_Sand_World
+    icon       = (null)
+    icon_state = iron world
+
+[OBJECT] /obj/skilldark/weapmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/hpplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sagemode
+    icon       = sagemode.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/hyuuga
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Uchiha_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Escaper
+    icon       = items.dmi
+    icon_state = Escaper
+
+[OBJECT] /turf/Town_Objects/Wall33333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/chuninpaper/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Clone_Jutsu
+    icon       = (null)
+    icon_state = clone
+
+[OBJECT] /obj/eyeac
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall9
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kunaiweap
+    icon       = Handheld Kunai.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/darkpiercingbolt
+    icon       = darkpiercingbolt.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Deidara
+    icon       = Akatsuki.dmi
+    icon_state = Diedera
+
+[OBJECT] /obj/items/equippable/Chakra_Blade/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/sandclone/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/guild/leader/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandfist
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/arrowcursor
+    icon       = cursor.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/shoes
+    icon       = Shoes.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/guild/leader/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sand/Sand_Clone_Jutsu
+    icon       = (null)
+    icon_state = sand clone
+
+[OBJECT] /turf/Grass/Flowers
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/cupboard
+    icon       = (null)
+    icon_state = cupboard
+
+[OBJECT] /mob/proc/var/var/new/obj/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/hyuuga/Rotation
+    icon       = jutsus.dmi
+    icon_state = kaiten
+
+[OBJECT] /obj/hudbuttons/Hide
+    icon       = (null)
+    icon_state = hide
+
+[OBJECT] /mob/MissonMob
+    icon       = NPCs.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Log/log2
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /mob/tmp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha
+    icon       = Inside Konoha.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Cloth_Mask/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/vibrato
+    icon       = vibratingsounddrill.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leaf
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/sand
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/snakeclone
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/gale1/var/orig
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/top
+    icon       = (null)
+    icon_state = top
+
+[OBJECT] /turf/MetalFence/f99
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/darkpiercingbolt/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/icon/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/One_Use_Tracker/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /world/var/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/cloud
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Combat_Helmet/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Teuchi
+    icon       = (null)
+    icon_state = Teuchi
+
+[OBJECT] /turf/MetalFence/f9999
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/kaguya/Dance_of_the_Seedling_Ferns
+    icon       = (null)
+    icon_state = seedling ferns
+
+[OBJECT] /obj/items/equippable/White_Pants
+    icon       = Pants White.dmi
+    icon_state = 
+
+[OBJECT] /obj/rasenclone2/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/breakable/Shuriken
+    icon       = shuriken.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/shukakus/tip
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/deidarahair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Boxing_Gloves/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/geninpaper/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/repbar
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/redroof9
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Mod/verb/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/chaov
+    icon       = chakrabarrier.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/fireball/right
+    icon       = (null)
+    icon_state = right
+
+[OBJECT] /obj/usable/Blood_Pill
+    icon       = (null)
+    icon_state = Blood Pill
+
+[OBJECT] /turf/InsideKonoha/blue111
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Waist_Scarf/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackfire/new/obj/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller/verb/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/blue222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Fifty_Pack_Weaponry
+    icon       = (null)
+    icon_state = 50 Pack Weaponry
+
+[OBJECT] /obj/windsword
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Log/log
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/byakugan
+    icon       = HUDbyakugan.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Death_Viewing/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/var/hp1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/var/hp2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/zankuuha/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shirtgreen
+    icon       = Shirt Green.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/blue333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Mastered_Substitution
+    icon       = (null)
+    icon_state = mastered substitution
+
+[OBJECT] /mob/NPC/General_NPC
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/gale1
+    icon       = gale.dmi
+    icon_state = 2
+
+[OBJECT] /obj/gale2
+    icon       = gale.dmi
+    icon_state = 1
+
+[OBJECT] /obj/items/equippable/Leaf_Flak_Jacket
+    icon       = Leaf Flak Jacket.dmi
+    icon_state = 
+
+[OBJECT] /obj/items/Tracker/verb/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kaitenoverlays
+    icon       = kaiten.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/kaitenoverlays/o1
+    icon       = (null)
+    icon_state = 1
+
+[OBJECT] /obj/kaitenoverlays/o2
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /obj/kaitenoverlays/o3
+    icon       = (null)
+    icon_state = 3
+
+[OBJECT] /obj/kaitenoverlays/o4
+    icon       = (null)
+    icon_state = 4
+
+[OBJECT] /obj/kaitenoverlays/o5
+    icon       = (null)
+    icon_state = 5
+
+[OBJECT] /obj/kaitenoverlays/o6
+    icon       = (null)
+    icon_state = 6
+
+[OBJECT] /obj/kaitenoverlays/o7
+    icon       = (null)
+    icon_state = 7
+
+[OBJECT] /obj/kaitenoverlays/o8
+    icon       = (null)
+    icon_state = 9
+
+[OBJECT] /mob/Owner/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka3/verb/var/icon/var/icon/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Grass/Left_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/unfadingtt
+    icon       = (null)
+    icon_state = unfadingtt
+
+[OBJECT] /client/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sandc/Sand_Coffin
+    icon       = (null)
+    icon_state = sand coffin
+
+[OBJECT] /obj/onetwentyeight
+    icon       = 
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Handheld_Kunai/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireball/left
+    icon       = (null)
+    icon_state = left
+
+[OBJECT] /mob/Mod/verb/var/list/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Kazekage_Suit/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/nara/Shadow_Sewing_Jutsu
+    icon       = (null)
+    icon_state = shadow sewing
+
+[OBJECT] /obj/Kage_Papers/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Advanced_Tracker/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Narutos_Jacket
+    icon       = Narutos Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sunglasses/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/gsickling
+    icon       = sickling.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/graffiti
+    icon       = graffiti.dmi
+    icon_state = pick("1","2","3","4","5","6","7")
+
+[OBJECT] /obj/skilldark/moveplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/konentrance2
+    icon       = kon entrance2.png
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/konentrance3
+    icon       = kon entrance3.png
+    icon_state = (null)
+
+[OBJECT] /obj/snakeclone/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireballl
+    icon       = fireballlarge.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge44
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/tumbleweedmaker/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge55
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Pants/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Gas_Bomb
+    icon       = (null)
+    icon_state = Gas Bomb
+
+[OBJECT] /obj/items/equippable/Green_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningflashtop
+    icon       = lightningflash.dmi
+    icon_state = not now
+
+[OBJECT] /obj/cursesnaketrail
+    icon       = bitesnake.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Combat_Helmet
+    icon       = Combat Helmet.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/guardteleleaf
+    icon       = (null)
+    icon_state = enterg
+
+[OBJECT] /mob/proc/var/list/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hudbuttons/Attack
+    icon       = (null)
+    icon_state = attack
+
+[OBJECT] /obj/jutsu/soundc/Chakra_Barrier
+    icon       = (null)
+    icon_state = chakra barrier
+
+[OBJECT] /obj/jutsu/leafnon/Lightning_Blade
+    icon       = (null)
+    icon_state = lightning blade
+
+[OBJECT] /mob/NPC/RandomNPC/var/stat1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/var/stat2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillrapidregen
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/guild/leader/verb/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/gourd
+    icon       = Sand Gourd.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/scroll2spawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_I/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireball/topright
+    icon       = (null)
+    icon_state = top right
+
+[OBJECT] /mob/ironsand/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Middle
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Kazekage_Hat/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hotslot
+    icon       = HUDnumbers.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/hyuuga
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shirtgrey
+    icon       = Shirt Grey.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/bonespike2
+    icon       = seedlingfernscopy.dmi
+    icon_state = 2
+
+[OBJECT] /mob/Animal/Boar
+    icon       = boar.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/iron/Iron_Shield
+    icon       = (null)
+    icon_state = iron shield
+
+[OBJECT] /mob/proc/var/var/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Kage_Papers/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/deathforestbuilding/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/hyuuga
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/coffinmovetrail
+    icon       = sandcoffinshoot.dmi
+    icon_state = trail
+
+[OBJECT] /obj/jutsu/sound/Massacre_Shadow_Snakes
+    icon       = (null)
+    icon_state = massacresnakes
+
+[OBJECT] /obj/treeo
+    icon       = treetr.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Kage/Taka/verb/var/mob/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/roguedude
+    icon       = Rogue.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/list/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/spider/Golden_Spider_Spike
+    icon       = (null)
+    icon_state = spiderspikes
+
+[OBJECT] /obj/items/equippable/Orange_Pants/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Handheld_Kunai/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Cloak/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/var/list/var/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka3/verb/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/villskill1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/villskill2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/villskill3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/villskill4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Radio/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/verb/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/square/haircbox
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Cloth_Mask
+    icon       = Cloth Mask.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Dirt
+    icon       = Dirt.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/tutline1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/tutline2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterasu/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/narutosjacket
+    icon       = Narutos Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/fireballl/topleft
+    icon       = (null)
+    icon_state = top left
+
+[OBJECT] /obj/sandcoffinb/nine
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/asumahair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel
+    icon       = skillnumber.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall222
+    icon       = (null)
+    icon_state = wall222
+
+[OBJECT] /mob/Animal/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_II/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/windpressureblast/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation
+    icon       = mapeasy.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/MissonMob/var/new/obj/items/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Chakra_Barrier
+    icon       = chakrabarrier.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/proc/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/GM/_100
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/wind/Sandstorm
+    icon       = jutsus.dmi
+    icon_state = sandstorm
+
+[OBJECT] /obj/Chakra_Barrier/new/obj/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonespike/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bars
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/new/obj/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /client/proc/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Advanced_Tracking
+    icon       = (null)
+    icon_state = advanced tracking
+
+[OBJECT] /turf/Buildings/hospital1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillconcentrate
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /world/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/submast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall22222
+    icon       = (null)
+    icon_state = wall22222
+
+[OBJECT] /obj/usable/Earth_Scroll/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Done
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/troj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterasu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/breakable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Narutos_Jacket/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu/uchiha/var/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hudbuttons/Throw
+    icon       = (null)
+    icon_state = _throw
+
+[OBJECT] /obj/usable/var/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/sasukehair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Red_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/robertt
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/windswordexp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/graffiti/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/iron/Iron_Sand_Control
+    icon       = (null)
+    icon_state = iron sand control
+
+[OBJECT] /obj/dragonsstorm/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/generichair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/raikagehat
+    icon       = Raikage Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/blackboltbomb/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Akatsuki_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Face_Mask/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/pylon
+    icon       = temp.dmi
+    icon_state = pylon
+
+[OBJECT] /obj/radar
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Katana/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/purpleroof9
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /client/proc/var/var/savefile
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/beigejacket
+    icon       = Beige Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/deathforestbuilding/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /area/ZabuzaGoAway
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/new/obj/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Paint
+    icon       = items.dmi
+    icon_state = Paint
+
+[OBJECT] /obj/items/equippable/Green_Pants/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_III/verb/new/obj/jutsu/blacklightning
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Pants/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/spiderarrow
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Beige_Jacket
+    icon       = Beige Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/graffiti/verb/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/headband
+    icon       = Shinobi Headband.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/kakashispawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/troj/Lightning_Spear
+    icon       = (null)
+    icon_state = lightning spear
+
+[OBJECT] /mob/player
+    icon       = base.dmi
+    icon_state = null
+
+[OBJECT] /obj/ironspikes/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/table222
+    icon       = (null)
+    icon_state = table222
+
+[OBJECT] /obj/square
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/spider/Spider_Sticking_Spit
+    icon       = (null)
+    icon_state = spiderspit
+
+[OBJECT] /turf/charcreation/Hair/mohawkhair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Babysitting_Mission_Proof
+    icon       = items.dmi
+    icon_state = Mission Proof
+
+[OBJECT] /turf/InsideKonoha/table333
+    icon       = (null)
+    icon_state = table333
+
+[OBJECT] /turf/charcreation/Hair/afrohair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /world/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sound/Curse_Bite
+    icon       = (null)
+    icon_state = curse bite
+
+[OBJECT] /turf/InsideKonoha/table444
+    icon       = (null)
+    icon_state = table444
+
+[OBJECT] /turf/charcreation/Appearance/South
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/leafjacket
+    icon       = Leaf Flak Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Grass
+    icon       = Grass.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/proc/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/berlinhair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/eyeshadow/black
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall3333333333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/SoundAcademy
+    icon       = Sound Academy.png
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/hyuuga/One_Twenty_Eight_Palms
+    icon       = (null)
+    icon_state = 128 strikes
+
+[OBJECT] /obj/items
+    icon       = (null)
+    icon_state = 
+
+[OBJECT] /mob/MissonMob/var/new/obj/items/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireballl/topright
+    icon       = (null)
+    icon_state = top right
+
+[OBJECT] /obj/Vit_Dummy
+    icon       = Vit Dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Shuriken_Clone_Jutsu
+    icon       = (null)
+    icon_state = shuriken clone
+
+[OBJECT] /obj/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Zetsu
+    icon       = Akatsuki.dmi
+    icon_state = Zetsu
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/spider
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/kakashihatake
+    icon       = Kakashi.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/runcatspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/houseFOD
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_II/verb/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/chaplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/repbar/sound
+    icon       = soundrep.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/fruitbowl
+    icon       = (null)
+    icon_state = fruitbowl
+
+[OBJECT] /obj/items/equippable/Orange_Pants/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonebullet2
+    icon       = fingerbullet.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Stealth_Suit/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand
+    icon       = Sand.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leafnon/Fire_Dragon_Flame_Blast
+    icon       = (null)
+    icon_state = fire dragon flame blast
+
+[OBJECT] /world
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Sasori
+    icon       = Akatsuki.dmi
+    icon_state = Sasori
+
+[OBJECT] /mob/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shinobi_Headband/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fire/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sound/Striking_Shadow_Snake
+    icon       = (null)
+    icon_state = shadowsnake
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller/verb/new/obj/items/equippable/new/obj/items/equippable/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/cloudcombatspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Grey_Pants/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/var/list/var/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonfire
+    icon       = dragonflames.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/sandbarrier
+    icon       = sandshell.dmi
+    icon_state = 
+
+[OBJECT] /obj/skilldark/laststand
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Dirt/Left_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/nara
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC
+    icon       = NPCs.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/irukaspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/galeslice/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/repbar/leaf
+    icon       = leafrep.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/shadowfist
+    icon       = shadowpunch.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Orange_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/mistdemonsuit
+    icon       = Mist Demon Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shinobi_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/sandc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Sound_Clan_Screen
+    icon       = soundscreen.png
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Five_Hundred_Pack_Weaponry
+    icon       = (null)
+    icon_state = 500 Pack Weaponry
+
+[OBJECT] /mob/Mod/verb/var/list/var/savefile
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cumcannon/east
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Con_Dummy
+    icon       = Con Dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Kage_Papers
+    icon       = Inside Konoha.dmi
+    icon_state = paper
+
+[OBJECT] /obj/empty
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Eyes/blackeye
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironspikes/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/straycatspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/galeslice/var/rightie
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspread/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shinobi_Shirt
+    icon       = Leaf Shinobi Shirt.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/laststand
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Tracker/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cloakingstart
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/chair1
+    icon       = (null)
+    icon_state = chair1
+
+[OBJECT] /turf/InsideKonoha/chair2
+    icon       = (null)
+    icon_state = chair2
+
+[OBJECT] /obj/jutsu/spider/Spider_War_Bow
+    icon       = (null)
+    icon_state = spiderbow
+
+[OBJECT] /obj/usable/Gas_Bomb/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonewhiptrail
+    icon       = danceclematis.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Face_Mask/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sound_Leader_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/akat
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Tumbleweed
+    icon       = Tumbleweed.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Earth_Scroll
+    icon       = (null)
+    icon_state = Earth Scroll
+
+[OBJECT] /turf/Snow
+    icon       = Snow.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/billboard/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/highov
+    icon       = invisibleman.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/dbzhair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Green_Jump_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/eyeshadow/hyuuga
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Bee_Killing_Blaze_Bomb
+    icon       = (null)
+    icon_state = Fire Bomb
+
+[OBJECT] /obj/items/Tracker/verb/var/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/breakable/Kunai
+    icon       = kunai.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Kazekage_Hat/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffinb/seven
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kaiten
+    icon       = kaiten.dmi
+    icon_state = main
+
+[OBJECT] /obj/kazekagesuit
+    icon       = Kazekage Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/bonespike/var/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/soundcombatguy
+    icon       = base.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_I
+    icon       = items.dmi
+    icon_state = Secret Scroll I
+
+[OBJECT] /obj/spiderarrow/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Green_Jump_Suit/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Poster1
+    icon       = Poster 1.png
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Itachi
+    icon       = Akatsuki.dmi
+    icon_state = Itachi
+
+[OBJECT] /obj/items/equippable/White_Pants/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/nara
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/waistscarf
+    icon       = Waist Scarf.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/speedmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Chakra_Barrier/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/plant1
+    icon       = (null)
+    icon_state = plant1
+
+[OBJECT] /turf/InsideKonoha/plant2
+    icon       = (null)
+    icon_state = plant2
+
+[OBJECT] /turf/InsideKonoha/plant3
+    icon       = (null)
+    icon_state = plant3
+
+[OBJECT] /turf/InsideKonoha/plant4
+    icon       = (null)
+    icon_state = plant4
+
+[OBJECT] /obj/items/equippable/Combat_Helmet/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blood_Exile_Armor/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Half_Helmet/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/repbar/sand/var
+    icon       = (null)
+    icon_state = num2text(percent)
+
+[OBJECT] /turf/Dirt/Right_Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Tsunami_Creation
+    icon       = sandwave.dmi
+    icon_state = begin
+
+[OBJECT] /world/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/rapidregen
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/Deer
+    icon       = deer.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Title2
+    icon       = Title2.png
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Title3
+    icon       = Title3.png
+    icon_state = (null)
+
+[OBJECT] /obj/blackfdmg/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Str_Dummy
+    icon       = Str Dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/rashoumonshield
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shinobi_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/zankuuhat
+    icon       = splicingsoundwave.dmi
+    icon_state = trail
+
+[OBJECT] /obj/pantswhite
+    icon       = Pants White.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Appearance/Finalize
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House
+    icon       = GM House.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/sound
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireballl/right
+    icon       = (null)
+    icon_state = right
+
+[OBJECT] /obj/jutsu/blacklightning/Black_Thunder_Dragon
+    icon       = (null)
+    icon_state = black thunder dragon
+
+[OBJECT] /obj/coffinmove
+    icon       = sandcoffinshoot.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blood_Exile_Armor/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/trojt
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sand/Wind_Sword
+    icon       = (null)
+    icon_state = wind sword
+
+[OBJECT] /turf
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Advanced_Tracker/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/arrowpointing
+    icon       = arrowpointing.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red111
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bandages/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/leafunderup
+    icon       = Leaf Shinobi Shirt.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/imitation/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/red333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill
+    icon       = skill.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/ironrain/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/greenjumpsuit
+    icon       = Green Jump Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/handmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandwave
+    icon       = sandwave.dmi
+    icon_state = end
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/blacklightning
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bloodtrail
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/var/var/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/viralt
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Smoke_Bomb/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Dirt/Grass
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Rasengan
+    icon       = (null)
+    icon_state = rasengan
+
+[OBJECT] /obj/jutsu/kaguya/Dance_of_the_Camellia
+    icon       = (null)
+    icon_state = camellia
+
+[OBJECT] /mob/Animal/proc/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand2/Rock
+    icon       = (null)
+    icon_state = rock
+
+[OBJECT] /obj/weaponscroll
+    icon       = weaponscroll.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/cloudcombatspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironspear/end
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence
+    icon       = Metal Fence.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspear/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/spiderchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller/verb/new/obj/items/equippable/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/sandc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/hardworker
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Appearance
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/guild/member/verb/var/tmp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu/uchiha/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff
+    icon       = cliff.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/eKunai
+    icon       = kunai.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spider
+    icon       = spiderrain.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Cloth_Mask/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/shikamaruhair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/weaponscroll/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/savefile
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/wind
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Leaf_Flak_Jacket/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Tree/tree2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Tree/tree3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Tree/tree6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall333333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/stormreleaseparayisingfielddense
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Green_Pants
+    icon       = Pants Green.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall22222222222
+    icon       = (null)
+    icon_state = wall22222222222
+
+[OBJECT] /obj/items/equippable/Raikage_Hat/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sound_Flak_Jacket/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillpowplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair_Color/black
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/GM/Academy_Student
+    icon       = (null)
+    icon_state = Academy Student
+
+[OBJECT] /mob/tutorial/iruka3/verb/var/icon/var/icon/var/icon/var/icon/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Tracker/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/uchihahouse2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Leaf_Clan_Screen
+    icon       = leafscreen.png
+    icon_state = (null)
+
+[OBJECT] /obj/Safe_Zone
+    icon       = safezone.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Raikage_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/uchihachoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Kazekage_Hat
+    icon       = Kazekage Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillrevenge
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Ayame
+    icon       = (null)
+    icon_state = Ayame
+
+[OBJECT] /obj/billboard/var/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/troj/new/obj/jutsu/troj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/indoortele
+    icon       = (null)
+    icon_state = enter
+
+[OBJECT] /obj/treeo/t1
+    icon       = (null)
+    icon_state = 1
+
+[OBJECT] /obj/treeo/t2
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /obj/treeo/t3
+    icon       = (null)
+    icon_state = 3
+
+[OBJECT] /obj/treeo/t4
+    icon       = (null)
+    icon_state = 4
+
+[OBJECT] /obj/treeo/t5
+    icon       = (null)
+    icon_state = 5
+
+[OBJECT] /obj/treeo/t6
+    icon       = (null)
+    icon_state = 6
+
+[OBJECT] /obj/treeo/t7
+    icon       = (null)
+    icon_state = 7
+
+[OBJECT] /obj/treeo/t8
+    icon       = (null)
+    icon_state = 8
+
+[OBJECT] /obj/treeo/t9
+    icon       = (null)
+    icon_state = 9
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/iron
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /world/proc/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb/var/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shitstep
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/elsenew/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall2222222
+    icon       = (null)
+    icon_state = wall2222222
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/list/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/soundchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/soundc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffin
+    icon       = sandcoffin.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/stealthsuit
+    icon       = Stealth Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/var/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/soundcombatspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/Zabu
+    icon       = (null)
+    icon_state = Zabu
+
+[OBJECT] /obj/usable/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/table1
+    icon       = (null)
+    icon_state = table1
+
+[OBJECT] /turf/InsideKonoha/table2
+    icon       = (null)
+    icon_state = table2
+
+[OBJECT] /turf/InsideKonoha/table3
+    icon       = (null)
+    icon_state = table3
+
+[OBJECT] /turf/InsideKonoha/table4
+    icon       = (null)
+    icon_state = table4
+
+[OBJECT] /obj/items/equippable/Boxing_Gloves/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/Anko
+    icon       = (null)
+    icon_state = Anko
+
+[OBJECT] /obj/waterfallstep
+    icon       = waterfallstep.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/mobblock
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/sandchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironspear/tip
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonespike
+    icon       = seedlingferns.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leaf/One_Thousand_Years_of_Death
+    icon       = (null)
+    icon_state = one thousand years of death
+
+[OBJECT] /turf/InsideKonoha/green1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/kakashihair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_I/verb/new/obj/jutsu/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Full_Water_Container
+    icon       = items.dmi
+    icon_state = Full Water Container
+
+[OBJECT] /obj/fire2
+    icon       = flame.dmi
+    icon_state = pick("1","2")
+
+[OBJECT] /obj/fireb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Hand1
+    icon       = hand1.png
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Hand2
+    icon       = hand2.png
+    icon_state = (null)
+
+[OBJECT] /turf/Weather/Rain
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Tree
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hudbuttons
+    icon       = hudbuttons.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/tumbleweedmaker
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green111
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/akatsuki_leave
+    icon       = (null)
+    icon_state = exit
+
+[OBJECT] /obj/graffitispawner
+    icon       = graffiti.dmi
+    icon_state = 3
+
+[OBJECT] /obj/tbillboard/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Appearance/North
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/Steve
+    icon       = (null)
+    icon_state = Steve
+
+[OBJECT] /turf/InsideKonoha/wall222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f999
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/strplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironspiketrail
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sicklewind
+    icon       = sickling.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/wind
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/new/obj/items/new/obj
+    icon       = (null)
+    icon_state = 
+
+[OBJECT] /obj/items/equippable/White_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/stairs1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/stairs2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/stairs3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/stairs4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/imitationt
+    icon       = shadowtrail.dmi
+    icon_state = trail
+
+[OBJECT] /obj/items/equippable/Uchiha_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Konan
+    icon       = Akatsuki.dmi
+    icon_state = Konan
+
+[OBJECT] /obj/chidori
+    icon       = chidori.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/Tracker/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/speedmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Half_Full_Water_Container
+    icon       = items.dmi
+    icon_state = Half Full Water Container
+
+[OBJECT] /turf/charcreation/Hair/irukahair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/One_Use_Tracker/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/glasses
+    icon       = Glasses.dmi
+    icon_state = (null)
+
+[OBJECT] /client/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bandages/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/bottom
+    icon       = (null)
+    icon_state = bottom
+
+[OBJECT] /turf/GM_House/unfadingt
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hudbuttons/Skill_Tree
+    icon       = (null)
+    icon_state = skill tree
+
+[OBJECT] /mob/MissonMob/Temari
+    icon       = (null)
+    icon_state = Temari
+
+[OBJECT] /mob/Kage/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sleep
+    icon       = sleep.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/geninpaper
+    icon       = Inside Konoha.dmi
+    icon_state = paper
+
+[OBJECT] /mob/NPC/StandNPC
+    icon       = NPCs.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/iron
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shirtwhite
+    icon       = Shirt White.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/One_Use_Tracker/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sound/Rashoumon
+    icon       = (null)
+    icon_state = rashoumon
+
+[OBJECT] /obj/windsword/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Cloud_Flak_Jacket/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillhardworker
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Boxing_Gloves
+    icon       = Boxing Gloves.dmi
+    icon_state = inv
+
+[OBJECT] /obj/coffinmove/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Mod/verb/var/list/var/var/mob/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Mist_Demon_Suit/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Jail/light
+    icon       = (null)
+    icon_state = light
+
+[OBJECT] /obj/items/equippable/Uchiha_Shirt
+    icon       = Uchiha Shirt.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/opacity
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Soundequipment
+    icon       = Sound equipment house.png
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/new/obj/jutsu/sound
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/sandclone/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Tan_Shirt
+    icon       = Shirt Tan.dmi
+    icon_state = (null)
+
+[OBJECT] /client/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kaitendense
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Right
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Leaf_Zone
+    icon       = safezone.dmi
+    icon_state = leaf
+
+[OBJECT] /turf/tutenter8/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/billboard1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/billboard2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/billboard3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shukakusspear
+    icon       = shukakuspear.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/kaguyachoose/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Triple_Windmill
+    icon       = (null)
+    icon_state = triplewindmill
+
+[OBJECT] /mob/NPC/RandomNPC/leafcombatguy
+    icon       = base.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/kaguya
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Waterfall/Waterfall/var/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/deathforestbuilding
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Void/Void1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Void/Void2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cursesnake/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/billboard/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/punch1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/punch2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_II
+    icon       = items.dmi
+    icon_state = Secret Scroll II
+
+[OBJECT] /obj/items/Secret_Scroll_IV
+    icon       = items.dmi
+    icon_state = Secret Scroll IV
+
+[OBJECT] /turf/charcreation/Hair/womanhair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Middle
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /area/Water2
+    icon       = Water.dmi
+    icon_state = Water
+
+[OBJECT] /mob/NPC/RandomNPC/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Raikage_Hat
+    icon       = Raikage Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Phoenix_Flower_Jutsu
+    icon       = (null)
+    icon_state = phoenix flower
+
+[OBJECT] /obj/sixtyfour
+    icon       = 
+    icon_state = (null)
+
+[OBJECT] /obj/Pow_Dummy
+    icon       = Pow Dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top9
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Shadow_Clone_Jutsu
+    icon       = (null)
+    icon_state = shadow clone
+
+[OBJECT] /turf/Grass/Middle
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sand_Gourd/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/cloud
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Grey_Pants
+    icon       = Pants Grey.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Mist_Coat
+    icon       = Blue Mist Coat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/blacklightning
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillhpplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Body_Flicker_Technique
+    icon       = (null)
+    icon_state = body flicker
+
+[OBJECT] /obj/items/Paint2
+    icon       = items.dmi
+    icon_state = Paint
+
+[OBJECT] /obj/items/equippable/Chakra_Blade/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/barriermid
+    icon       = chakrabarrier.dmi
+    icon_state = mid
+
+[OBJECT] /obj/items/equippable/Sunglasses
+    icon       = Sunglasses.dmi
+    icon_state = inv
+
+[OBJECT] /turf/charcreation/Hair_Color
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Heros_Water
+    icon       = (null)
+    icon_state = Hero's Water
+
+[OBJECT] /turf/Cliff/cave2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/cave3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/cloudcombatguy
+    icon       = base.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/graffiti/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/density
+    icon       = mapeasy.dmi
+    icon_state = density
+
+[OBJECT] /client
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bandages
+    icon       = Bandages.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/soundc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/cattemp
+    icon       = cat.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/itachihair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/iron/Iron_Dissolve
+    icon       = (null)
+    icon_state = iron sand dissolve
+
+[OBJECT] /mob/Kage/verb/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Mangekyou_Sharingan
+    icon       = (null)
+    icon_state = mangekyou
+
+[OBJECT] /obj/ryo/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shorts
+    icon       = Black Shorts.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc
+    icon       = (null)
+    icon_state = jutsu
+
+[OBJECT] /obj/jutsu/soundc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firebomb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterasu/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sandc/Sand_Tsunami
+    icon       = (null)
+    icon_state = sand tsunami
+
+[OBJECT] /turf/Buildings/SoundkageMansion
+    icon       = Soundkage Mansion.png
+    icon_state = (null)
+
+[OBJECT] /obj/barriertop
+    icon       = chakrabarrier.dmi
+    icon_state = top
+
+[OBJECT] /turf/InsideSound/wall444
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Super_Dummy
+    icon       = dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Waterfall/Waterfall
+    icon       = (null)
+    icon_state = Waterfall
+
+[OBJECT] /turf/Snow/Right_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/academy
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj/new/obj/jutsu/uchiha/new/obj/jutsu/uchiha/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/pantsgrey
+    icon       = Pants Grey.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb/var/var/var/icon/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/a8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/question/verb/new/obj/usable/new/obj/usable/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/sandc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Peregrine_Falcon_Drop
+    icon       = (null)
+    icon_state = peregrine falcon drop
+
+[OBJECT] /obj/skilldark/willpower
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sound/Curse_Seal
+    icon       = (null)
+    icon_state = curse seal
+
+[OBJECT] /obj/Spawn_Point/scroll3spawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bone_Sword/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cumshot
+    icon       = cumshot.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/fireball/top
+    icon       = (null)
+    icon_state = top
+
+[OBJECT] /mob/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/nara/Shadow_Neck_Bind
+    icon       = (null)
+    icon_state = shadow neck bind
+
+[OBJECT] /obj/skilllevel/villskill1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/villskill2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/villskill3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/villskill4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Cloak
+    icon       = Black Cloak.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Gas_Bomb/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/herbspawner
+    icon       = herb.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/Substitution
+    icon       = (null)
+    icon_state = substitution
+
+[OBJECT] /obj/NPC_Block
+    icon       = mapeasy.dmi
+    icon_state = block
+
+[OBJECT] /turf/geninpaper/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironprison
+    icon       = ironprison.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Orange_Shirt
+    icon       = Shirt Orange.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/submast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Glasses/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Raikage_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/GM/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/Menik
+    icon       = (null)
+    icon_state = Menik
+
+[OBJECT] /obj/items/equippable/Beige_Jacket/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/fence
+    icon       = (null)
+    icon_state = Fence
+
+[OBJECT] /turf/Arena/wall222222222222
+    icon       = (null)
+    icon_state = wall222222222222
+
+[OBJECT] /obj/Spawn_Point
+    icon       = spawnpoint.dmi
+    icon_state = spawn
+
+[OBJECT] /turf/Town_Objects/fence1
+    icon       = (null)
+    icon_state = Fence1
+
+[OBJECT] /turf/Town_Objects/fence2
+    icon       = (null)
+    icon_state = Fence2
+
+[OBJECT] /turf/Cliff/cave
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillweapmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/herb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Cloud_Flak_Jacket/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/kaguya/Dance_of_the_Pines
+    icon       = (null)
+    icon_state = pines
+
+[OBJECT] /turf/Buildings/house1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/house2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/house3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/house4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/house5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/house6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Eyes/browneye
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Waterfall/Waterfall/var/new/obj/items/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspeartrail
+    icon       = lightningtrail.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/player/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/topright
+    icon       = (null)
+    icon_state = top right
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/sandc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shorts/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/hokagehouse1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireball/topleft
+    icon       = (null)
+    icon_state = top left
+
+[OBJECT] /obj/usable/Radio/verb/var/list/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dummy
+    icon       = dummy.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/uchihashirt
+    icon       = Uchiha Shirt.dmi
+    icon_state = (null)
+
+[OBJECT] /tmp/tmp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireballl/bottomright
+    icon       = (null)
+    icon_state = bottom right
+
+[OBJECT] /mob/tutorial
+    icon       = Iruka.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Combat_Armor/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Appearance_Screen
+    icon       = finalize.png
+    icon_state = (null)
+
+[OBJECT] /obj/shirtorange
+    icon       = Shirt Orange.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Pein
+    icon       = Akatsuki.dmi
+    icon_state = Pein
+
+[OBJECT] /obj/smoke
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/MissonMob/var/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/strawhat
+    icon       = Straw Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/tremolo
+    icon       = deathview.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/bars/chakrabar/var
+    icon       = (null)
+    icon_state = num2text(percent)
+
+[OBJECT] /mob/proc/var/list/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/leafnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/icon/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Title
+    icon       = Title1.png
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/proc/var/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/nara/Shadow_Summoning
+    icon       = (null)
+    icon_state = shadow summoning
+
+[OBJECT] /obj/items/equippable/Blue_Mist_Coat/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Grass/Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/webbed
+    icon       = spiderspit.dmi
+    icon_state = caught
+
+[OBJECT] /obj/fireballl/top
+    icon       = (null)
+    icon_state = top
+
+[OBJECT] /turf/charcreation/Village_Screen
+    icon       = villagescreen.png
+    icon_state = (null)
+
+[OBJECT] /area/DropToDeath/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Dirt/Patch
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Pants
+    icon       = Pants Black.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/zwave/superzleft
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Jail/bar
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leaf/Twin_Dragon_Weapon_Barrage
+    icon       = (null)
+    icon_state = twin dragon weapon barrage
+
+[OBJECT] /obj/hit
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/darkpiercingboltt
+    icon       = darkpiercingbolt.dmi
+    icon_state = trail
+
+[OBJECT] /turf/Town_Objects/Wall2222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonsstorm/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/darkbolt
+    icon       = effect.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Chakra_Control_Pill/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/headbandla
+    icon       = Left Arm Headband Style.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/headbandll
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/headbandra
+    icon       = Right Arm Headband Style.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/headbandrl
+    icon       = Right Leg Headband Style.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/headbandss
+    icon       = Sideway Style Headband.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/headbandws
+    icon       = Waist Style Headband.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Darkness/handdark
+    icon       = hand shadow.png
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Raikage_Suit
+    icon       = Raikage Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/bin
+    icon       = (null)
+    icon_state = bin
+
+[OBJECT] /turf/Buildings/Soundarena
+    icon       = Sound arena.png
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/hyuuga/Sixty_Four_Palms
+    icon       = (null)
+    icon_state = 64 strikes
+
+[OBJECT] /obj/jutsu/soundnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu/uchiha/var/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Left
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leafnon/Shadow_Clone_Combo
+    icon       = (null)
+    icon_state = shadow clone combo
+
+[OBJECT] /obj/log
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironspikes
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Handheld_Kunai
+    icon       = Handheld Kunai.dmi
+    icon_state = inv
+
+[OBJECT] /turf/Void
+    icon       = Void.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Air_Bullet
+    icon       = airbullet.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/paralysis/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand2
+    icon       = Sand.dmi
+    icon_state = (null)
+
+[OBJECT] /mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandacademy
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/cover
+    icon       = cover.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb/var/var/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/collision
+    icon       = collision.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Twenty_Pack_Weaponry
+    icon       = (null)
+    icon_state = 20 Pack Weaponry
+
+[OBJECT] /turf/Jail/bar2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Jail/bar3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Jail/bar4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Jail/bar5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shinobi_Headband/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sunglasses
+    icon       = Sunglasses.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/fire
+    icon       = flame.dmi
+    icon_state = pick("1","2")
+
+[OBJECT] /obj/catimage
+    icon       = cat.dmi
+    icon_state = image
+
+[OBJECT] /obj/jutsu/nara/Shadow_Fist_Jutsu
+    icon       = (null)
+    icon_state = shadow fist
+
+[OBJECT] /obj/rasenclone1/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kimage
+    icon       = (null)
+    icon_state = image
+
+[OBJECT] /obj/proc/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Uchiha_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironshield
+    icon       = ironshield.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/skilltree
+    icon       = skilltree.png
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone
+    icon       = base.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/iron/Iron_Sand_Spikes
+    icon       = (null)
+    icon_state = iron sand spikes
+
+[OBJECT] /obj/ryo
+    icon       = items.dmi
+    icon_state = Ryo1
+
+[OBJECT] /turf/Town_Objects
+    icon       = Town Objects.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/say
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/hyuuga
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillmoveplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Hokage_Hat/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/tmp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/hardworker
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sand_Flak_Jacket/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /tmp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/sandchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Waterfall/Waterfall/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonfiretrail
+    icon       = dragonflames.dmi
+    icon_state = trail
+
+[OBJECT] /mob/Kage/Taka/verb/var/mob/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/items/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/gourdov
+    icon       = Sand Gourd Overlay.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/willpower
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Grey_Pants/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Cloud_Flak_Jacket
+    icon       = Cloud Flak Jacket.dmi
+    icon_state = 
+
+[OBJECT] /obj/sandcoffin/nine
+    icon       = (null)
+    icon_state = 9
+
+[OBJECT] /turf/InsideKonoha/orange1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bloodexilearmor
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shirt
+    icon       = Shirt Blue.dmi
+    icon_state = (null)
+
+[OBJECT] /area/DropToDeath/var/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/spider
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall44
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/chuninpaper
+    icon       = Inside Konoha.dmi
+    icon_state = paper
+
+[OBJECT] /mob/NPC/StandNPC/Kakuzu
+    icon       = Akatsuki.dmi
+    icon_state = Kakuzu
+
+[OBJECT] /obj/jutsu/cloud
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/akat_exit
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/guild
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/One_Hundred_Pack_Weaponry/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/radar/blit
+    icon       = radar.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/tree
+    icon       = mapeasy.dmi
+    icon_state = tree
+
+[OBJECT] /obj/stormreleaseparayisingfield/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/wind
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shoes/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shadowsewingt
+    icon       = shadowsew.dmi
+    icon_state = trail
+
+[OBJECT] /obj/usable/Radio/verb/var/list/var/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_I/verb/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/eyeshadow/green
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/White_Pants/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/stairs1
+    icon       = (null)
+    icon_state = stairs1
+
+[OBJECT] /turf/InsideKonoha/stairs2
+    icon       = (null)
+    icon_state = stairs2
+
+[OBJECT] /turf/InsideKonoha/dred11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/Fubar
+    icon       = (null)
+    icon_state = Fubar
+
+[OBJECT] /obj/violenttrail
+    icon       = violentwindpalm.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Half_Helmet/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/charactermenu/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/table333333
+    icon       = (null)
+    icon_state = table333333
+
+[OBJECT] /obj/usable/Smoke_Bomb
+    icon       = (null)
+    icon_state = Smoke Bomb
+
+[OBJECT] /obj/shukakus/hit1
+    icon       = shukakuground.dmi
+    icon_state = 1
+
+[OBJECT] /obj/shukakus/hit2
+    icon       = shukakuground.dmi
+    icon_state = 2
+
+[OBJECT] /obj/shukakus/hit3
+    icon       = shukakuground.dmi
+    icon_state = 3
+
+[OBJECT] /obj/shukakus/hit4
+    icon       = shukakuground.dmi
+    icon_state = 4
+
+[OBJECT] /mob/verb/var/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/iron
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/rwall11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/rwall22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/rwall33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/wall1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/wall2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/wall3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bluebolt
+    icon       = effect.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/soundcombatspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/blue1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/blue2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/blue3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/One_Hundred_Pack_Weaponry
+    icon       = (null)
+    icon_state = 100 Pack Weaponry
+
+[OBJECT] /obj/fireball/bottom
+    icon       = (null)
+    icon_state = bottom
+
+[OBJECT] /obj/items/Captured_Boar
+    icon       = items.dmi
+    icon_state = Captured Boar
+
+[OBJECT] /turf/Canoe
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/hyuuga/Mountain_Crusher
+    icon       = (null)
+    icon_state = mountain crusher
+
+[OBJECT] /obj/items/equippable/Merchants_Hat/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair_Color/yellow
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireball/bottomright
+    icon       = (null)
+    icon_state = bottom right
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterasu/new/obj/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackfire/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/chaplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/billboard/akatsuki
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandentrance
+    icon       = Sand Entrance.png
+    icon_state = (null)
+
+[OBJECT] /obj/fflower
+    icon       = firephoenix.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor
+    icon       = (null)
+    icon_state = 
+
+[OBJECT] /turf/Town_Objects/Wall3333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Mod/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/strikesnaketrail
+    icon       = strikingshadow.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/verb/var/icon/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/blacklightning/Storm_Release_Parayising_Field
+    icon       = (null)
+    icon_state = storm release paralysing field
+
+[OBJECT] /turf/Town_Objects/UchihaSymbol2
+    icon       = (null)
+    icon_state = uchiha symbol2
+
+[OBJECT] /obj/float
+    icon       = float.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Dragon_Flames_Jutsu
+    icon       = (null)
+    icon_state = dragon flames
+
+[OBJECT] /client/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackcloak
+    icon       = Black Cloak.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall111
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/ironchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cumcannon/west
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/villagenext
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackheadband
+    icon       = Black Shinobi Headband.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Chakra_Control_Pill
+    icon       = (null)
+    icon_state = Chakra Control Pill
+
+[OBJECT] /obj/sandcoffinb/center
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/graffiti/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/John
+    icon       = (null)
+    icon_state = Steve
+
+[OBJECT] /obj/items/Coordinates
+    icon       = items.dmi
+    icon_state = Coordinates
+
+[OBJECT] /turf/Town_Objects/Wall333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Bone_Creation
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Skin/white
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/soundleadersuit
+    icon       = Sound Leader Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/billboard/leaf
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/spiderarrowt
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Animal/Stray_Cat
+    icon       = straycat.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Appearance/East
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/stormreleaseparayisingfield/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandentrancewall
+    icon       = Sand Entrance Wall.png
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/spider/Golden_Spider_Kunai
+    icon       = (null)
+    icon_state = spiderkunai
+
+[OBJECT] /obj/skilllevel/concentrate
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/tutenter8/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/indoortelebaby
+    icon       = (null)
+    icon_state = babysit
+
+[OBJECT] /mob/tutorial/question
+    icon       = NPCs.dmi
+    icon_state = ????
+
+[OBJECT] /turf/Town_Objects/Wall1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandstormslow
+    icon       = sandstormslow.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/soundjacket
+    icon       = Sound Flak Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/moveplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/image/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller/verb/new/obj/items/equippable/new/obj/items/equippable/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/sound
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackfire/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shoes/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall3333333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall333333333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Fire_Bomb/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/Kankuro
+    icon       = (null)
+    icon_state = Kankuro
+
+[OBJECT] /turf/InsideKonoha/chair
+    icon       = (null)
+    icon_state = chair
+
+[OBJECT] /obj/items/equippable/Orange_Pants/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandhosp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f99999
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Handheld_Kunai/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Tracker
+    icon       = items.dmi
+    icon_state = Tracker
+
+[OBJECT] /turf/charcreation/clanchoice/kaguyachoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Glasses
+    icon       = Glasses.dmi
+    icon_state = inv
+
+[OBJECT] /obj/jutsu/Transformation
+    icon       = (null)
+    icon_state = transformation
+
+[OBJECT] /area/Sandstorm
+    icon       = Sandstorm.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/weapmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Mist_Demon_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Advanced_Tracker/verb/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/soundchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sandc/Shukakus_Spear
+    icon       = (null)
+    icon_state = shukakusspear
+
+[OBJECT] /turf/InsideKonoha/floor1
+    icon       = (null)
+    icon_state = floor1
+
+[OBJECT] /turf/InsideKonoha/floor2
+    icon       = (null)
+    icon_state = floor2
+
+[OBJECT] /turf/InsideKonoha/floor3
+    icon       = (null)
+    icon_state = floor3
+
+[OBJECT] /turf/InsideKonoha/floor4
+    icon       = (null)
+    icon_state = floor4
+
+[OBJECT] /turf/InsideKonoha/floor5
+    icon       = (null)
+    icon_state = floor5
+
+[OBJECT] /turf/InsideKonoha/floor6
+    icon       = (null)
+    icon_state = floor6
+
+[OBJECT] /turf/InsideKonoha/floor7
+    icon       = (null)
+    icon_state = floor7
+
+[OBJECT] /turf/warp/tolocation/outdoortele
+    icon       = (null)
+    icon_state = exit
+
+[OBJECT] /obj/items/One_Use_Tracker/verb/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/runcatspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_III/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/boxinggloves
+    icon       = Boxing Gloves.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall2222222222
+    icon       = (null)
+    icon_state = wall2222222222
+
+[OBJECT] /obj/items/equippable/Grey_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonsstorm
+    icon       = dragonsstorm.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/player/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Memorial
+    icon       = Memorial.png
+    icon_state = (null)
+
+[OBJECT] /obj/Spider_Sticking_Spit
+    icon       = spiderspit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point
+    icon       = spawnpoint.dmi
+    icon_state = animalspawn
+
+[OBJECT] /turf/charcreation/cloudchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackthunderdragon/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/StandNPC/TempContractor/var/list/var/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Straw_Hat/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/zankuuha
+    icon       = splicingsoundwave.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leaf
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/hidemast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/var/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Fire_Bomb
+    icon       = (null)
+    icon_state = Fire Bomb
+
+[OBJECT] /turf/Jail
+    icon       = jail.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/mob/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/chakrabladesh
+    icon       = Chakra Bladesh.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/zabuzatutspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/kakashispawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Twenty_Pack_Weaponry/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/bald
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hotslotnum/bar1
+    icon       = (null)
+    icon_state = h1
+
+[OBJECT] /obj/hotslotnum/bar2
+    icon       = (null)
+    icon_state = h2
+
+[OBJECT] /obj/hotslotnum/bar3
+    icon       = (null)
+    icon_state = h3
+
+[OBJECT] /obj/hotslotnum/bar4
+    icon       = (null)
+    icon_state = h4
+
+[OBJECT] /obj/hotslotnum/bar5
+    icon       = (null)
+    icon_state = h5
+
+[OBJECT] /obj/hotslotnum/bar6
+    icon       = (null)
+    icon_state = h6
+
+[OBJECT] /obj/hotslotnum/bar7
+    icon       = (null)
+    icon_state = h7
+
+[OBJECT] /obj/hotslotnum/bar8
+    icon       = (null)
+    icon_state = h8
+
+[OBJECT] /obj/hotslotnum/bar9
+    icon       = (null)
+    icon_state = h9
+
+[OBJECT] /obj/items/equippable/Akatsuki_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/geninexamexit
+    icon       = mapeasy.dmi
+    icon_state = downstairs
+
+[OBJECT] /obj/items/Secret_Scroll_III
+    icon       = items.dmi
+    icon_state = Secret Scroll III
+
+[OBJECT] /turf/Cliff/Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Grass/Left_Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Red_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred111
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Kage/Akatsuki/verb/var/mob/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Hokage2
+    icon       = hokage2.png
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Red_Shirt
+    icon       = Shirt Red.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/bench11
+    icon       = (null)
+    icon_state = bench11
+
+[OBJECT] /obj/repbar/leaf/var
+    icon       = (null)
+    icon_state = num2text(percent)
+
+[OBJECT] /mob/Clone/sandclone/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Tan_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Skin
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Face_Mask/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cloakingend
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningflash
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/spider/Spider_Cocoon
+    icon       = (null)
+    icon_state = spidercocoon
+
+[OBJECT] /turf/charcreation/Hair_Color/red
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sand
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffinb/five
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/GM
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange111
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange222
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/taka
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/breakable/Golden_Spider_Spike
+    icon       = spiderspike.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sound_Flak_Jacket/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/shadowclone/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka3/verb/var/icon/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Pants/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/neckbind
+    icon       = neckbind.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/orange333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shoes
+    icon       = Shoes.dmi
+    icon_state = 
+
+[OBJECT] /obj/windpressureblast/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/wind/Air_Bullet
+    icon       = (null)
+    icon_state = air bullet
+
+[OBJECT] /obj/chakraball
+    icon       = chakrac.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/UchihaSymbol
+    icon       = (null)
+    icon_state = uchiha symbol
+
+[OBJECT] /turf/charcreation/clanchoice/narachoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffin/three
+    icon       = (null)
+    icon_state = 3
+
+[OBJECT] /mob/NPC/General_NPC/momochizabuza
+    icon       = Zabuza.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/leaf
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireball/bottomleft
+    icon       = (null)
+    icon_state = bottom left
+
+[OBJECT] /obj/items/equippable/Katana
+    icon       = katana.dmi
+    icon_state = inv
+
+[OBJECT] /obj/sandcoffinb/four
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bandages
+    icon       = Bandages.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Blood_Pill/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shinobi_Headband
+    icon       = Shinobi Headband.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/topleft
+    icon       = (null)
+    icon_state = top left
+
+[OBJECT] /turf/charcreation/Hair_Color/green
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Right
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/boneswordsh
+    icon       = boneswordsh.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/herb
+    icon       = herb.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/hpplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Fifty_Pack_Weaponry/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Eyes
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/spider/Rain_Of_Spiders
+    icon       = (null)
+    icon_state = rain of spiders
+
+[OBJECT] /obj/items/Empty_Water_Container
+    icon       = items.dmi
+    icon_state = Empty Water Container
+
+[OBJECT] /turf/Weather
+    icon       = weather.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Pants/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sound/Shuriken_Barrage
+    icon       = (null)
+    icon_state = shuriken barrage
+
+[OBJECT] /area/CatStayHere
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Five_Hundred_Pack_Weaponry/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonsstorm/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/var/var/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonebullet
+    icon       = fingerbullet.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sand/Wind_Pressure_Blast
+    icon       = (null)
+    icon_state = wind pressure blast
+
+[OBJECT] /obj/amaterasu/new/obj/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /q
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/sandchoose/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shukakusspearp
+    icon       = shukakuspear.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffin/one
+    icon       = (null)
+    icon_state = 1
+
+[OBJECT] /obj/lightningspread
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl
+    icon       = greatdragonflames.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Chakra_Barrier/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/wire/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Mist_Demon_Suit
+    icon       = Mist Demon Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/iron/Iron_Sand_Spear
+    icon       = (null)
+    icon_state = iron spear
+
+[OBJECT] /obj/items/equippable/Glasses/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/billboard/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/halfhelmet
+    icon       = Half Helmet.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspear/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/var
+    icon       = (null)
+    icon_state = jutsu
+
+[OBJECT] /obj/cloakshadow
+    icon       = cloakingstep.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/blue1roof9
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/straycatspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/guardtelesand
+    icon       = (null)
+    icon_state = enterg
+
+[OBJECT] /obj/sandcoffinb
+    icon       = sandfuneral.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/sandcoffin/six
+    icon       = (null)
+    icon_state = 6
+
+[OBJECT] /obj/breakable/Sand_Shuriken
+    icon       = sshuriken.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Chidori
+    icon       = (null)
+    icon_state = chidori
+
+[OBJECT] /obj/runshadow
+    icon       = sneakrun.dmi
+    icon_state = pick("1","2","3","4","5","6","7")
+
+[OBJECT] /mob/tutorial/iruka2/verb/var/var/var/icon/var/icon/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/weedspawner/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspread/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/bottomleft
+    icon       = (null)
+    icon_state = bottom left
+
+[OBJECT] /obj/sandcoffin/two
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /obj/usable/Chakra_Pill
+    icon       = (null)
+    icon_state = Chakra Pill
+
+[OBJECT] /obj/items/equippable/Orange_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/proc/var/new/obj/items/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sand_Flak_Jacket/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/right
+    icon       = (null)
+    icon_state = right
+
+[OBJECT] /mob/MissonMob/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/nara
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/GM/GM
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterassu/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shirtred
+    icon       = Shirt Red.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/leafcombatspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/kaguya
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/chuninpaper/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Combat_Armor/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/geninexamenter
+    icon       = mapeasy.dmi
+    icon_state = upstairs
+
+[OBJECT] /obj/greatdragonflames
+    icon       = greatdragonflames.dmi
+    icon_state = middle
+
+[OBJECT] /obj/usable/Advanced_Tracker
+    icon       = items.dmi
+    icon_state = Advanced Tracker
+
+[OBJECT] /obj/shirttan
+    icon       = Shirt Tan.dmi
+    icon_state = (null)
+
+[OBJECT] /area/DropToDeath
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/proc/var/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/blacklightning
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Kage/Taka/verb/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackshorts
+    icon       = Black Shorts.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sound_Leader_Suit/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sandc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/aladder
+    icon       = (null)
+    icon_state = ladder
+
+[OBJECT] /turf/Jail/ground
+    icon       = (null)
+    icon_state = ground
+
+[OBJECT] /obj/cursechakra
+    icon       = chakracurse.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/zabuzatutspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Memorial2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackfdmg/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Green_Pants/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var/new/obj/usable/var/new/obj/usable/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/float/pk
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/GM/Host
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /client/var/list/var/obj/radar/blit/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sound_Flak_Jacket
+    icon       = Sound Flak Jacket.dmi
+    icon_state = 
+
+[OBJECT] /mob/NPC/StandNPC/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/table33333
+    icon       = (null)
+    icon_state = table33333
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/iron/new/obj/jutsu/iron
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/dred3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/eyeshadow
+    icon       = darken.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/green33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/ramen
+    icon       = (null)
+    icon_state = ramen
+
+[OBJECT] /obj/square/eyebox
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/merchantshat
+    icon       = Merchants Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_IV/verb/new/obj/jutsu/leafnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/clone/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Merchants_Hat/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/new/obj/items/equippable/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/serpentbelt
+    icon       = Serpent Belt.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/Soundhospital
+    icon       = Sound hospital.png
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/himage
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair_Color/blue
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/leaf_exit
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/square/skinbox
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/rasenclone1
+    icon       = (null)
+    icon_state = jutsu
+
+[OBJECT] /obj/rasenclone2
+    icon       = (null)
+    icon_state = jutsu
+
+[OBJECT] /mob/GM/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/villageback2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/list/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/question/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Combat_Helmet/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/Tracker/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/uzumakichoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/eyeshadow/brown
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/proc/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/villageback
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/General_NPC/proc/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/nara
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/cNew
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sound
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shinobi_Shirt/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/burybegin
+    icon       = sandwavebury.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/bfire2
+    icon       = amaterasu.dmi
+    icon_state = pick("1","2")
+
+[OBJECT] /obj/skill/skillstrplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/MissonMob/Kabuto
+    icon       = (null)
+    icon_state = Kabuto
+
+[OBJECT] /obj/items/equippable/Chakra_Blade/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/mob/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/herbspawner/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSound/wall4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ryo/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/scroll4spawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blood_Exile_Armor/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sandc/Sand_Shuriken
+    icon       = (null)
+    icon_state = sandshuriken
+
+[OBJECT] /obj/items/equippable/Sand_Flak_Jacket
+    icon       = Sand Flak Jacket.dmi
+    icon_state = 
+
+[OBJECT] /mob/Clone/shadowclone/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu
+    icon       = jutsus.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonsstorm/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/raikagesuit
+    icon       = Raikage Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/Secret_Scroll_IV/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/mobblockline
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Chakra_Pill/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/weed
+    icon       = weed.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Waterfall/Waterfall1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Waterfall/Waterfall2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cursemarks
+    icon       = curseseal.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/weed/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/MissonMob/var/new/obj/items/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/blacklightning
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/milk
+    icon       = (null)
+    icon_state = milk
+
+[OBJECT] /mob/Owner/verb/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Animal
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/buryend
+    icon       = sandwavebury.dmi
+    icon_state = down
+
+[OBJECT] /mob/tutorial/iruka3/verb/var/icon/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var/new/obj/usable/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o1
+    icon       = (null)
+    icon_state = 1
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o2
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o3
+    icon       = (null)
+    icon_state = 3
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o4
+    icon       = (null)
+    icon_state = 4
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o5
+    icon       = (null)
+    icon_state = 5
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o6
+    icon       = (null)
+    icon_state = 6
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o7
+    icon       = (null)
+    icon_state = 7
+
+[OBJECT] /obj/stormreleaseparayisingfieldoverlays/o8
+    icon       = (null)
+    icon_state = 9
+
+[OBJECT] /obj/items/equippable/Blue_Pants/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/GM/verb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/downstairtele
+    icon       = (null)
+    icon_state = downstairs
+
+[OBJECT] /obj/wire
+    icon       = wireshuriken.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/list/new/obj/jutsu/sound
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/gaarahair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/soundc/Splicing_Sound_Wave
+    icon       = (null)
+    icon_state = splicing
+
+[OBJECT] /obj/gale2/var/orig
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/troj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/billboard
+    icon       = missionbill.png
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/items/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kaiten/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Boxing_Gloves/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/leaf
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Hokage_Suit
+    icon       = Hokage Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Sand2/Rock2
+    icon       = (null)
+    icon_state = rock2
+
+[OBJECT] /turf/Sand2/Rock3
+    icon       = (null)
+    icon_state = rock3
+
+[OBJECT] /obj/items/equippable/Waist_Scarf/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sound/Death_Viewing_Technique
+    icon       = (null)
+    icon_state = deathviewing
+
+[OBJECT] /turf/MetalFence/f7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/MetalFence/f9
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/zwave/superzright
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillhandmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/spiderarrow/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Green_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandarena
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/Ino
+    icon       = (null)
+    icon_state = Ino
+
+[OBJECT] /obj/Spawn_Point/missing
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Clone/sandclone
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Distort
+    icon       = (null)
+    icon_state = distort
+
+[OBJECT] /obj/items/equippable/White_Shirt
+    icon       = Shirt White.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/clanskill2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/clanskill3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/clanskill4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/clanskill5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/clanskill6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/hyuuga/Byakugan
+    icon       = (null)
+    icon_state = byakugan
+
+[OBJECT] /obj/items/equippable/Sound_Flak_Jacket/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Owner/verb/var/list/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonespike/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu/uchiha/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspear
+    icon       = lightningspear.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shinobi_Headband/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillsubmast/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/Middle
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/combathelmet
+    icon       = Combat Helmet.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Kazekage_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sunglasses/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer1/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Sand_Zone
+    icon       = safezone.dmi
+    icon_state = sand
+
+[OBJECT] /turf/Tree/tree
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/cactus
+    icon       = (null)
+    icon_state = cactus
+
+[OBJECT] /obj/Spawn_Point/irukaspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hudbuttons/Throwing_Weapon_Toggle
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/rashoumon
+    icon       = rashoumon.dmi
+    icon_state = main
+
+[OBJECT] /obj/items/equippable/Kazekage_Suit
+    icon       = Kazekage Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Hokage_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/soundc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/Rin
+    icon       = (null)
+    icon_state = Zabu
+
+[OBJECT] /obj/dragonfire/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/imitation
+    icon       = shadowtrail.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skilldark/revenge
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/repbar/sand
+    icon       = sandrep.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/Owner
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/new/obj/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Pants/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Eyes/greeneye
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Green_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/pantsblack
+    icon       = Pants Black.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/poster1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/poster2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/poster3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/poster4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/poster5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/poster6
+    icon       = (null)
+    icon_state = poster6
+
+[OBJECT] /obj/zwave
+    icon       = supersplicingwave.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Line
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skillshadow
+    icon       = darken.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/hokagesuit
+    icon       = Hokage Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/beenest
+    icon       = beehive.dmi
+    icon_state = idle
+
+[OBJECT] /obj/items/equippable/Orange_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/soundnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leaf/Fireball_Jutsu
+    icon       = (null)
+    icon_state = fireball
+
+[OBJECT] /mob/Animal/var/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc/woodenbridge9
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/sandc/Sand_Shell
+    icon       = (null)
+    icon_state = sand shell
+
+[OBJECT] /obj/jutsu/leaf/Sexy_Jutsu
+    icon       = (null)
+    icon_state = sexy
+
+[OBJECT] /obj/jutsu/cloud/Lightning_Shuriken
+    icon       = (null)
+    icon_state = lightningshuriken
+
+[OBJECT] /obj/items/equippable/Raikage_Hat/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/new/obj/items/new/obj/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fire/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/list/var/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shadowsummontop
+    icon       = shadowsummon.dmi
+    icon_state = blank
+
+[OBJECT] /mob/Mod/verb/var/list/var/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/verb/var/list/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand2/Mountain
+    icon       = (null)
+    icon_state = Mountin
+
+[OBJECT] /mob/NPC/General_NPC/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Grey_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer1/Ibiki
+    icon       = (null)
+    icon_state = ibiki
+
+[OBJECT] /obj/violentwindpalm/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Sand/mix8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Town_Objects/Wall33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Kage/Akatsuki/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Tan_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bandages/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/heart
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterassu/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/projectiletrainingacad
+    icon       = training.dmi
+    icon_state = aim
+
+[OBJECT] /obj/sandup
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/tutweap
+    icon       = (null)
+    icon_state = 20 Pack Weaponry
+
+[OBJECT] /obj/items/equippable/Stealth_Suit
+    icon       = Stealth Suit.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Village_Screen2
+    icon       = villagescreen2.png
+    icon_state = (null)
+
+[OBJECT] /obj/rashou1
+    icon       = rashoumon.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Tobi
+    icon       = Akatsuki.dmi
+    icon_state = Tobi
+
+[OBJECT] /obj/billboard/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackthunderdragon
+    icon       = blackthunderdragon.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/smokebomb
+    icon       = smokebomb.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/repbar/sound/var
+    icon       = (null)
+    icon_state = num2text(percent)
+
+[OBJECT] /obj/items/equippable/Black_Cloak/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/square/hairbox
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Cloud_Flak_Jacket/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillsubmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/windsword/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterasu/new/obj/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/windswordexptop
+    icon       = windsword.dmi
+    icon_state = blank
+
+[OBJECT] /obj/items/equippable/Black_Shorts/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Merchants_Hat
+    icon       = Merchants Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha/new/obj/jutsu/hyuuga
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/violentwindpalm/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/wind/Sickling_Wind
+    icon       = (null)
+    icon_state = sickling wind
+
+[OBJECT] /mob/Mod/verb/var/list/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/paralysis
+    icon       = shadowtrail.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Grass/Left
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blazebomb
+    icon       = firebomb.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/ryo/proc
+    icon       = (null)
+    icon_state = Ryo1
+
+[OBJECT] /obj/Spawn_Point/sandcombatspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/geninpaper/verb/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackthunderdragont
+    icon       = blackthunderdragon.dmi
+    icon_state = trail
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/blacklightning
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leafnon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sound_Leader_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackraikiri
+    icon       = blackraikiri.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/GM/Owner
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blood_Exile_Armor
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/empty/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Hidan
+    icon       = Akatsuki.dmi
+    icon_state = Hidan
+
+[OBJECT] /obj/items/equippable/Narutos_Jacket/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/chakrablade
+    icon       = Chakra Blade.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shirtblue
+    icon       = Shirt Blue.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/list/var/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/kaguya/Dance_of_the_Willow
+    icon       = (null)
+    icon_state = willow
+
+[OBJECT] /world/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/handmast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/narutohair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Left
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bone_Sword/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/rashou1/o1
+    icon       = (null)
+    icon_state = 1
+
+[OBJECT] /obj/rashou1/o2
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /obj/rashou1/o3
+    icon       = (null)
+    icon_state = 3
+
+[OBJECT] /obj/rashou1/o4
+    icon       = (null)
+    icon_state = 4
+
+[OBJECT] /obj/rashou1/o5
+    icon       = (null)
+    icon_state = 5
+
+[OBJECT] /obj/rashou1/o6
+    icon       = (null)
+    icon_state = 6
+
+[OBJECT] /obj/rashou1/o7
+    icon       = (null)
+    icon_state = 7
+
+[OBJECT] /obj/rashou1/o8
+    icon       = (null)
+    icon_state = 9
+
+[OBJECT] /obj/items/equippable/Sand_Gourd/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/bench1
+    icon       = (null)
+    icon_state = bench1
+
+[OBJECT] /obj/skilldark/custjutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj/new/obj/jutsu/uchiha/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Katana/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/headbando
+    icon       = Shinobi Headband.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var/new/obj/usable/var/new/obj/items
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/blacklightning/Black_Lightning_Aura
+    icon       = (null)
+    icon_state = black lightning aura
+
+[OBJECT] /obj/strikingsnake/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bars/chakrabar
+    icon       = chakrabar.dmi
+    icon_state = 100
+
+[OBJECT] /obj/jutsu/soundc/Chakra_Absorption
+    icon       = (null)
+    icon_state = chakra absorb
+
+[OBJECT] /mob/guild/member/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/ironsand/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/turf1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/turf2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/turf3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Waterfall
+    icon       = Water.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall10
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall12
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall13
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall14
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall15
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall16
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall17
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall18
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall19
+    icon       = (null)
+    icon_state = wall19
+
+[OBJECT] /turf/InsideSand/wall20
+    icon       = (null)
+    icon_state = wall20
+
+[OBJECT] /turf/InsideSand/wall21
+    icon       = (null)
+    icon_state = wall21
+
+[OBJECT] /turf/InsideSand/wall22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideSand/wall23
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/bottomright
+    icon       = (null)
+    icon_state = bottom right
+
+[OBJECT] /obj/usable/Radio/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /proc/var/savefile
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Face_Mask
+    icon       = Face Mask.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var/new/obj/usable/var/new/obj/usable/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/One_Use_Tracker/verb/var/list/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blazebomb/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cursechakram
+    icon       = chakracursem.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/var/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer1/Parapa/Bine
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/weedspawner
+    icon       = weed.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Heaven_Scroll/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/mischud
+    icon       = HUD.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/verb
+    icon       = (null)
+    icon_state = rest
+
+[OBJECT] /turf/Cliff/Top10
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top12
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top13
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Cliff/Top14
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/kazekagehat
+    icon       = Kazekage Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SpecialClothingSeller/verb/new/obj/items/equippable/new/obj/items/equippable/new/obj/items/equippable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Stealth_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hudbuttons/Rest
+    icon       = (null)
+    icon_state = rest
+
+[OBJECT] /obj/Vibrating_Sound_Drill/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cloudjacket
+    icon       = Cloud Flak Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillchaplus
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/violentwindpalm
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shadowsewing
+    icon       = shadowsew.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/billboard/sound
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandjacket
+    icon       = Sand Flak Jacket.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/deerspawn
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/orochimaruhair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Bone_Sword
+    icon       = bonesword.dmi
+    icon_state = inv
+
+[OBJECT] /obj/skill/skilllaststand
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Misc
+    icon       = Town Objects.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/spider
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Shirt/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Orange_Pants
+    icon       = Pants Orange.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leaf/Sage_Mode
+    icon       = (null)
+    icon_state = sage mode
+
+[OBJECT] /turf/warp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sand_Gourd/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/clanchoice/crystalchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/charactermenu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/shirtblack
+    icon       = Shirt Black.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Left_Top
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka3/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/Genma
+    icon       = (null)
+    icon_state = Genma
+
+[OBJECT] /area/Water
+    icon       = Water.dmi
+    icon_state = Water
+
+[OBJECT] /mob/Kage/Akatsuki/verb/var/mob/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Heros_Water/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/firedragonl/left
+    icon       = (null)
+    icon_state = left
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/chuninexaminer2
+    icon       = (null)
+    icon_state = ibiki
+
+[OBJECT] /turf/Grass/Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Kid/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /client/var/list/var/obj/radar/blit
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/soundnon/Multiple_Attacks
+    icon       = (null)
+    icon_state = multiattack
+
+[OBJECT] /obj/jutsu/iron/Iron_Sand_Rain
+    icon       = (null)
+    icon_state = iron rain
+
+[OBJECT] /obj/Death_Viewing
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Darkness
+    icon       = Darknes.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/cursesnake
+    icon       = bitesnake.dmi
+    icon_state = bind
+
+[OBJECT] /obj/items/equippable/Stealth_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair/nejihair
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /area/Sandstorm/neargone
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/pantsorange
+    icon       = Pants Orange.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/ironrain
+    icon       = ironrain.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Shinobi_Headband/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/cumcannon
+    icon       = Torturer.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/wind/Ripping_Gale_Jutsu
+    icon       = (null)
+    icon_state = ripping gale jutsu
+
+[OBJECT] /turf/Town_Objects/Wall33333333
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fflower/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/gasbomb
+    icon       = smokebomb.dmi
+    icon_state = gas
+
+[OBJECT] /obj/eyeshadow/blue
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/soundc/Super_Sonic_Splicing_Wave
+    icon       = (null)
+    icon_state = super sonic splicing
+
+[OBJECT] /turf/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/RandomNPC/proc/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/var/list/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/sandstormwind
+    icon       = sandstormwind.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Arena/wall2222
+    icon       = (null)
+    icon_state = wall2222
+
+[OBJECT] /obj/sandcoffinb/three
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Kazekage_Suit/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skill/skillback
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/crater
+    icon       = crater.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/hotslot/hotslot1
+    icon       = (null)
+    icon_state = 1
+
+[OBJECT] /obj/hotslot/hotslot2
+    icon       = (null)
+    icon_state = 2
+
+[OBJECT] /obj/hotslot/hotslot3
+    icon       = (null)
+    icon_state = 3
+
+[OBJECT] /obj/hotslot/hotslot4
+    icon       = (null)
+    icon_state = 4
+
+[OBJECT] /obj/hotslot/hotslot5
+    icon       = (null)
+    icon_state = 5
+
+[OBJECT] /obj/hotslot/hotslot6
+    icon       = (null)
+    icon_state = 6
+
+[OBJECT] /obj/hotslot/hotslot7
+    icon       = (null)
+    icon_state = 7
+
+[OBJECT] /obj/hotslot/hotslot8
+    icon       = (null)
+    icon_state = 8
+
+[OBJECT] /obj/hotslot/hotslot9
+    icon       = (null)
+    icon_state = 9
+
+[OBJECT] /obj/mountainc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/tbillboard
+    icon       = missionbill.png
+    icon_state = (null)
+
+[OBJECT] /turf/Snow/Left_Bottom
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/new/obj/jutsu/nara
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Radio
+    icon       = (null)
+    icon_state = Radio
+
+[OBJECT] /obj/rasengan
+    icon       = rasengan.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shorts/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/GM/Kage
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/troj/Demon_Soul_Transfer
+    icon       = (null)
+    icon_state = demon soul transfer
+
+[OBJECT] /obj/items/Lost_Cat
+    icon       = cat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/cumcannon/south
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonesword
+    icon       = bonesword.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/boarspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Dirt/Patch2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Shinobi_Headband
+    icon       = Black Shinobi Headband.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Darkness/alpha1501
+    icon       = (null)
+    icon_state = alpha1501
+
+[OBJECT] /obj/breakable/Lightning_Shuriken
+    icon       = lightningshuriken.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/usable/Radio/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/new/obj/items/new/obj/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Cloud_Zone
+    icon       = safezone.dmi
+    icon_state = cloud
+
+[OBJECT] /mob/proc/var/new/obj/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Hair_Color/white
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/border8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/icon/var/icon/var/icon/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/wall11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/wall22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/wall33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Straw_Hat/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Hokage_Hat/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Appearance/West
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/table22
+    icon       = (null)
+    icon_state = table22
+
+[OBJECT] /turf/InsideKonoha/table33
+    icon       = (null)
+    icon_state = table33
+
+[OBJECT] /turf/InsideKonoha/table44
+    icon       = (null)
+    icon_state = table44
+
+[OBJECT] /turf/GM_House/yangtt
+    icon       = (null)
+    icon_state = yangtt
+
+[OBJECT] /mob/Kage/Akatsuki/verb/var/mob
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Leaf_Flak_Jacket/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/One_Use_Tracker
+    icon       = items.dmi
+    icon_state = One Use Tracker
+
+[OBJECT] /mob/tutorial/iruka1/verb/new/obj/items/equippable/var/icon/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/spiderbow
+    icon       = spiderbow.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/cocoon
+    icon       = spidercocoon.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/leaf/Fuuma_Shuriken
+    icon       = (null)
+    icon_state = fuuma shuriken
+
+[OBJECT] /obj/items/equippable/Green_Jump_Suit/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/table3333
+    icon       = (null)
+    icon_state = table3333
+
+[OBJECT] /obj/items/equippable/White_Pants/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonsstormtop
+    icon       = dragonsstorm.dmi
+    icon_state = 2
+
+[OBJECT] /turf/Dirt/Middle
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/One_Use_Tracker/verb/var/var/image
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/windpressureblast
+    icon       = windpressureblast.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/mangekyousharingan
+    icon       = mangekyousharingan.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/galeslice
+    icon       = gale.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Black_Cloak/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/skilllevel/custjutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/leafnon/new/obj/jutsu/uchiha
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/player/new/obj/items/new/obj/new/obj/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Red_Shirt/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Kage/Taka/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/airblast
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Spawn_Point/scroll1spawn
+    icon       = (null)
+    icon_state = scroll1spawn
+
+[OBJECT] /mob/proc/var
+    icon       = (null)
+    icon_state = 
+
+[OBJECT] /turf/charcreation/Eyes/blueeye
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/warp/tolocation/guardtelecloud
+    icon       = (null)
+    icon_state = enterg
+
+[OBJECT] /var/tmp
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/dragonsstorm/var/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/chakraarrow
+    icon       = template.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/radar/grid
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/GM
+    icon       = GMtitle.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/shadowsewing/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/chargefireball
+    icon       = fireball.dmi
+    icon_state = middle
+
+[OBJECT] /obj/items/equippable/Beige_Jacket/proc/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/proc/new/obj
+    icon       = (null)
+    icon_state = 
+
+[OBJECT] /mob/Mod/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/lightningspread/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Waist_Scarf
+    icon       = Waist Scarf.dmi
+    icon_state = inv
+
+[OBJECT] /turf/Buildings/sandhouse3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandhouse4
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandhouse5
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandhouse6
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandhouse7
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/Buildings/sandhouse8
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/Animal_Spawn_Point/deerspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/iruka2/verb/var/var/var/icon
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/ironrain/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/airboom
+    icon       = effect.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/blacklightningaura
+    icon       = blacklightningaura.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/new/obj/jutsu/soundnon/new/obj/jutsu/spider
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/amaterasu/new/obj/var/new/obj
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/MissonMob/var/new/obj/items/var/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Sand_Clan_Screen
+    icon       = sandscreen.png
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/leafchoose
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireballl/bottom
+    icon       = (null)
+    icon_state = bottom
+
+[OBJECT] /turf/Cliff/HokageFaces
+    icon       = hokage mountin.png
+    icon_state = (null)
+
+[OBJECT] /obj/ironspear
+    icon       = ironspear.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/ClothingSeller/verb/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/blackboltbomb
+    icon       = blackboltbomb.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Straw_Hat
+    icon       = Straw Hat.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/kaguya/Dance_of_the_Clematis
+    icon       = (null)
+    icon_state = clematis
+
+[OBJECT] /obj/jutsu/spider
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Blue_Pants
+    icon       = Pants Blue.dmi
+    icon_state = (null)
+
+[OBJECT] /turf/Log
+    icon       = logt.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/uchiha/Amaterasu
+    icon       = (null)
+    icon_state = amaterasu
+
+[OBJECT] /turf/InsideKonoha/blue11
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/blue22
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/blue33
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/Kage/verb/var/list/var/new/obj/jutsu
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/items/equippable/Sand_Gourd
+    icon       = Sand Gourd.dmi
+    icon_state = inv
+
+[OBJECT] /client/var/list
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/rwall1
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/rwall2
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/rwall3
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/bonedrill
+    icon       = danceclematis.dmi
+    icon_state = spear
+
+[OBJECT] /obj/repbar/cloud/var
+    icon       = (null)
+    icon_state = num2text(percent)
+
+[OBJECT] /obj/Spawn_Point/leafcombatspawn/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/InsideKonoha/bed1
+    icon       = (null)
+    icon_state = bed1
+
+[OBJECT] /turf/InsideKonoha/bed2
+    icon       = (null)
+    icon_state = bed2
+
+[OBJECT] /obj/items/equippable/Grey_Pants/verb
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/charcreation/Eyes/hyuugaeye
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/Konohamaru
+    icon       = (null)
+    icon_state = Konohamaru
+
+[OBJECT] /mob/Clone/shadowclone/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/jutsu/wind
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/fireballl/bottomleft
+    icon       = (null)
+    icon_state = bottom left
+
+[OBJECT] /mob/NPC/RandomNPC/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /mob/tutorial/question/verb/new/obj/usable/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/katanash
+    icon       = katanash.dmi
+    icon_state = (null)
+
+[OBJECT] /obj/ShurikenF
+    icon       = fuumashuriken.dmi
+    icon_state = (null)
+
+[OBJECT] /mob/NPC/StandNPC/SupplySeller/verb/var/new/obj/usable/var/new/obj/usable
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/proc/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/paralysist
+    icon       = shadowtrail.dmi
+    icon_state = trail
+
+[OBJECT] /obj/items/equippable/Cloth_Mask/proc
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /turf/GM_House/trojtt
+    icon       = (null)
+    icon_state = trojtt
+
+[OBJECT] /mob/var/var
+    icon       = (null)
+    icon_state = (null)
+
+[OBJECT] /obj/hotslotnum
+    icon       = HUDnumbers.dmi
+    icon_state = 1
+

@@ -1,0 +1,246 @@
+
+atlin
+	Xero
+		level = 80
+		hp = 140
+		maxhp = 140
+		maxexp = 8
+		exp = 0
+		cha = 79
+		maxcha = 79
+		str = 500
+		vit = 500
+		pow = 500
+		eye = "Brown"
+		hstyle = /obj/headband
+		gasamount = 0
+		curselevel = 0
+		smokeamount = 0
+		babysitted = 0
+		mission = null
+		mranks = 0
+		mranka = 0
+		mrankb = 0
+		curseused = 0
+		mrankc = 0
+		mrankd = 0
+		def = 500
+		con = 500
+		jutsutoggle = 0
+		status = "Game Master"
+		agi = 500
+		blind = 0
+		mangekyousecs = 0
+		seconds = 44
+		hours = 0
+		bounty = 0
+		maxbounty = 0
+		jailtime = 0
+		muted = 0
+		bountykills = 0
+		setbounty = 0
+		getbounty = 0
+		bountytarget = null
+		repcontribute = 0
+		minutes = 17
+		days = 0
+		weeks = 0
+		strexp = 0
+		vitexp = 6
+		graffiti = 0
+		powexp = 0
+		tapping = 0
+		defexp = 0
+		conexp = 0
+		fireamount = 0
+		agiexp = 0
+		ryo = 500
+		kills = 0
+		deaths = 0
+		clan = "Wind"
+		rank = "Academy Student"
+		village = "Sand"
+		wdmg = 0
+		armor = null
+		dead = 0
+		npc = 0
+		GM = 2
+		oldtrack = null
+		onwater = 0
+		swim = 0
+		byakugan = 0
+		hair = "Dragonball Z"
+		hair_red = 0
+		hair_blue = 0
+		hair_green = 0
+		pktoggle = 0
+		savedoverlays = null
+		savedname = "Xero"
+		in_guild = 0
+		guild_name = ""
+		guild_rank = ""
+		equipping = null
+		icon_name = "baseblack"
+		atktype = "Punch"
+		name = "Xero"
+		special = null
+		gloves = null
+		shoes = null
+		pant = null
+		shirt = null
+		runningt = 0
+		cloak = null
+		headgear = null
+		headband = null
+		mask = null
+		kstoggle = "Shuriken"
+		pant2 = null
+		shirt2 = null
+		weapon = null
+		weaponsh = null
+		slot1 = null
+		slot2 = null
+		slot3 = null
+		weedpick = 0
+		slot4 = null
+		slot5 = null
+		slot6 = null
+		slot7 = null
+		intut = 0
+		slot8 = null
+		slot9 = null
+		weap1 = 0
+		weap2 = 0
+		weap3 = 0
+		belt = null
+		fullbody = null
+		weapmax1 = 0
+		weapmax2 = 0
+		weapmax3 = 0
+		hengel = 100
+		bodyflickl = 100
+		clonel = 100
+		subl = 100
+		flashing = 0
+		shadowclone = 0
+		shurikenclone = 0
+		rasengan = 0
+		sexyh = 0
+		inchunin = 0
+		ingenin = 0
+		summoninglevel = 0
+		villskill1 = 0
+		villskill2 = 0
+		villskill3 = 0
+		villskill4 = 0
+		clanskill1 = 100
+		clanskill2 = 0
+		clanskill3 = 0
+		clanskill4 = 0
+		clanskill5 = 0
+		clanskill6 = 0
+		skillpoint = 338
+		skillclanjutsu1 = 1
+		skillclanjutsu2 = 0
+		skillclanjutsu3 = 0
+		skillclanjutsu4 = 0
+		skillclanjutsu5 = 0
+		skillclanjutsu6 = 0
+		skillvilljutsu1 = 0
+		skillvilljutsu2 = 0
+		skillvilljutsu3 = 0
+		skillvilljustu4 = 0
+		skillstrplus = 8
+		skillpowplus = 8
+		skillconcentrate = 8
+		skillhardworker = 4
+		skillhealthplus = 4
+		skillchakraplus = 4
+		skillrapidregen = 4
+		skilllaststand = 1
+		skillwillpower = 1
+		skillmoveplus = 3
+		skillhandmast = 0
+		rchannel = null
+		skillspeedmast = 14
+		pkkills = 0
+		skillcustjutsu = 0
+		skillwilloffire = 0
+		skillhidemast = 0
+		updated3 = 1
+		skillweapmast = 0
+		skillsubmast = 0
+		skillrevenge = 1
+		verbs = list(
+				/mob/GM/verb/World_Save,
+				/mob/GM/verb/Announce,
+				/mob/GM/verb/Ghost_Mode,
+				/mob/GM/verb/Create,
+				/mob/GM/verb/Teleloc,
+				/mob/GM/verb/World_Peace_Toggle,
+				/mob/GM/verb/Reboot,
+				/mob/GM/verb/World_Privacy_Toggle,
+				/mob/GM/verb/Invincibility,
+				/mob/GM/verb/Edit,
+				/mob/Mod/verb/Create_Pylon,
+				/mob/Mod/verb/Summon_To_Spawn,
+				/mob/Mod/verb/GM_House,
+				/mob/Mod/verb/Boot,
+				/mob/Mod/verb/Summon,
+				/mob/Mod/verb/Teleport,
+				/mob/Mod/verb/Jail,
+				/mob/Mod/verb/Unjail,
+				/mob/Mod/verb/Mute,
+				/mob/Mod/verb/Unmute,
+				/mob/Mod/verb/Ban,
+				/mob/Mod/verb/Rename,
+				/mob/Mod/verb/Unban,
+				/mob/Mod/verb/Strip_Naked,
+				/mob/Mod/verb/Reset_Variables,
+				/mob/Mod/verb/Delete,
+				/mob/Mod/verb/OOC,
+				/mob/verb/Create_Guild,
+				/mob/verb/pausebreak,
+				/mob/verb/Private_Say,
+				/mob/verb/hotslot9,
+				/mob/verb/hotslot8,
+				/mob/verb/hotslot7,
+				/mob/verb/hotslot6,
+				/mob/verb/hotslot5,
+				/mob/verb/hotslot4,
+				/mob/verb/hotslot3,
+				/mob/verb/hotslot2,
+				/mob/verb/hotslot1,
+				/mob/verb/Village_Say,
+				/mob/verb/Say,
+				/mob/verb/Help,
+				/mob/verb/Toggle_Running,
+				/mob/verb/Toggle_Weaponry,
+				/mob/verb/View_Key_Map,
+				/mob/verb/Meditate,
+				/mob/verb/Hide,
+				/mob/verb/Rest,
+				/mob/verb/Interact,
+				/mob/verb/Throw,
+				/mob/verb/Save,
+				/mob/verb/Attack,
+				/mob/verb/Who,
+				/mob/verb/FAQ)
+		jutsus = list(object(".0"),object(".1"),object(".2"),object(".3"),object(".4"))
+			.0
+			.1
+				type = /obj/jutsu/Substitution
+			.2
+				type = /obj/jutsu/Body_Flicker_Technique
+			.3
+				type = /obj/jutsu/Transformation
+			.4
+				type = /obj/jutsu/wind/Sickling_Wind
+		usable = list()
+		itemlist = list(object(".0"))
+			.0
+				type = /obj/ryo
+				name = "500 Ryo"
+		last_x = 108
+		last_y = 162
+		last_z = 1
